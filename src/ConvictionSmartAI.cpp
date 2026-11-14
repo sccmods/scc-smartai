@@ -2,10 +2,9 @@
 // Smarter guards, configured in ConvictionSmartAI.ini. Two parts:
 //
 // 1. Tuning (applied as the game reads its INIs; no UMD repacking).
-//    A chained hook on FConfigFile::Read (0x43E7B0, the same mechanism as ConvictionINI, ConvictionMaxQuality and
-//    ConvictionSights; notes\ini-overrides.md) rewrites the AI keys of NpcConfig.ini, the Npc*Config.ini /
+//    A chained hook on FConfigFile::Read (0x43E7B0; notes\ini-overrides.md) rewrites the AI keys of NpcConfig.ini, the Npc*Config.ini /
 //    NPC_*.ini class files and AiConfig.ini right after each file is parsed. Values are scaled from what the
-//    file holds, so UMD edits and ConvictionINI overrides are kept and scaled too. targets.h (generated from
+//    file holds, so UMD edits and other INI overrides are kept and scaled too. targets.h (generated from
 //    the retail UMD by tools\gen_targets.py) lists every section that defines one of the keys.
 //      [Senses]   vision cone / box distances, time to spot the player, hearing ranges of every reaction,
 //                 "6th sense" tracking after line of sight breaks, LKP prediction.
@@ -173,7 +172,7 @@ ReactionOverride g_overrides[kMaxOverrides];
 int g_numOverrides = 0;
 
 const char* const kDefaultOverrides[][2] = {
-    // The squad radio's "alert" call and ConvictionRadioGhost's cut-off call: investigate the caller's
+    // The squad radio's "alert" call and a cut-off radio call (AI_INTERRUPTED_RADIO_CALL): investigate the caller's
     // position instead of a startle (retail: RT_Big, IT_None). Same shape as AI_HEAR_NPC_HURT.
     {"INTERRUPTED_RADIO_CALL",
      "eAwarenessLevelMax=AL_INVESTIGATE, eInvestigateType=IT_Interaction, eInvestigateSpeed=IS_Walk, "
