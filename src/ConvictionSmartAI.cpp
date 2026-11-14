@@ -937,6 +937,7 @@ struct Guard {
 Guard g_guards[kMaxGuards];
 int g_numGuards = 0;
 BYTE* g_level = nullptr;
+DWORD g_levelGen = 0;  // scc::LevelGen() of g_level: a new map's LevelInfo can reuse the old address
 float g_nextScan = 0;
 int g_scans = 0;
 
@@ -1009,6 +1010,7 @@ void LogStats(float now, int np) {
 
 void ResetLevel(BYTE* level) {
     g_level = level;
+    g_levelGen = scc::LevelGen();
     g_numGuards = 0;
     g_numZones = 0;
     g_numCheckIns = 0;
@@ -1337,7 +1339,7 @@ bool ObjPtr(BYTE* p) {
 void Scan(BYTE* aim) {
     BYTE* level = At<BYTE*>(aim, AIM_Level);
     if (!level || *reinterpret_cast<DWORD*>(level) != VT_LevelInfo) return;
-    if (level != g_level) ResetLevel(level);
+    if (level != g_level || scc::LevelGen() != g_levelGen) ResetLevel(level);
     float now = At<float>(level, LI_TimeSeconds);
     // Time went backwards: a checkpoint reload in the same level. Pending check-ins, zones and history belong to
     // the old attempt (those guards are alive again).
@@ -1564,6 +1566,7 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID) {
         Log("Not Conviction_game.exe at 0x400000; nothing installed");
         return TRUE;
     }
+    scc::InstallLevelGen();
     if (!CheckConfigCode()) Log("Unexpected config code in Conviction_game.exe; tuning disabled");
     else Log(InstallReadHook() ? "Tuning: hook installed on FConfigFile::Read (%d targets)"
                                : "Tuning: hook install failed", (int)(sizeof(kTargets) / sizeof(kTargets[0])));
@@ -1580,6 +1583,10 @@ extern "C" __declspec(dllexport) int __cdecl ConvictionReload() {
     if (!g_dir[0]) return 1;  // not loaded into the game
     bool was = g_cfg.squad && !g_squadFaulted;
     LoadSquad(g_cfg);
+    // Check-ins queued before CheckIn was switched off would all fire at once when it comes back on.
+    if (!g_cfg.checkIn) g_numCheckIns = 0;
+    // A shorter ScanInterval applies now, not after the old one runs out.
+    if (g_nextScan > g_lastNow + (float)g_cfg.scanInterval) g_nextScan = g_lastNow + (float)g_cfg.scanInterval;
     // The radio state was not updated while it was off (or after a fault): start fresh on the next tick.
     if (g_cfg.squad && !was) {
         if (g_squadFaulted) Log("Squad radio switched on again after the earlier exception");
