@@ -1318,9 +1318,19 @@ void HandleDeaths(float now, BYTE* const* players, int np) {
 
 // A pointer that can be an object: aligned, above the low 64 KB, in user space, with a vtable in the exe.
 // (A live object always passes; a stale or wrong pointer usually fails here instead of faulting.)
+// User space ends at 2 GB, or near 4 GB with the large-address-aware exe: ask the system.
+DWORD UserSpaceEnd() {
+    static DWORD end = [] {
+        SYSTEM_INFO si;
+        GetSystemInfo(&si);
+        return reinterpret_cast<DWORD>(si.lpMaximumApplicationAddress);
+    }();
+    return end;
+}
+
 bool ObjPtr(BYTE* p) {
     DWORD a = reinterpret_cast<DWORD>(p);
-    if (a < 0x10000 || (a & 3) || a >= 0x80000000u) return false;
+    if (a < 0x10000 || (a & 3) || a > UserSpaceEnd() - 4) return false;
     DWORD vt = *reinterpret_cast<DWORD*>(p);
     return vt >= 0x00F00000 && vt < 0x01400000;
 }
