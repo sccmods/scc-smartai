@@ -11,6 +11,9 @@
 //      [Search]   search radii, how long guards keep searching, reaction delays, group-search join delays,
 //                 chance to check behind them.
 //      [Combat]   combat-propagation delay and range, suppression recovery, surprise freeze, grenade aim.
+//      [Aim]      the NPC hit model (m_sNPCShootingProfile and the shooting modifiers): how soon after seeing the
+//                 player shots can hit, the fastest first shot on entering combat, and how much partial cover
+//                 and shadow make the player harder to hit (retail: neither counts).
 //      [Reactions] per-event overrides of the reaction (diversion) table, aiconfig m_astDiversionList.
 //      [Tactics]  the game's own squad coordinator (AEAIManager, per soldier class: m_GlobalAIParametersByClass,
 //                 read by the per-player pass 0x5903E6 that orders flanks and charges - charge picker 0x582F8A
@@ -117,29 +120,34 @@ struct Config {
     double visionRange = 115;
     double detectionTime = 85;
     double hearingRange = 125;
-    double sixthSense = 2.5;     // retail 1.5
+    double sixthSense = 1.5;     // retail 1.5
     double lkpPrediction = 0.5;  // retail 0.1
     // [Search]
     double searchRadius = 130;
     double searchTime = 150;
-    double reactionDelay = 70;
+    double reactionDelay = 100;
     double groupSearchDelay = 50;
     double checkBehind = 0.5;    // retail 0.3
     // [Combat]
-    double propagationDelay = 50;
+    double propagationDelay = 60;
     double propagationRange = 200;
-    double suppressRecovery = 70;
-    double surpriseTime = 75;
+    double suppressRecovery = 85;
+    double surpriseTime = 60;
     int grenadeUpgrade = 1;
     // [Tactics] (the native squad coordinator, aiconfig [Echelon.EAIManager])
     int flankers = 1;             // added to iNbMaxFlank of every soldier class
-    int chargers = 1;             // added to iNbMaxCharge and iNbMaxALKPCharge
+    int chargers = 0;             // added to iNbMaxCharge and iNbMaxALKPCharge
     double flankDelay = 60;       // iFlankDelay, fTimeToFlankWhenNoOneHasHitSam, LastStand.., fTimeToFlankAfterGrenade
-    double chargeDelay = 70;      // fTimeToChargeWhenNoOneHasSeenSam(+ALKP), LastStand..
+    double chargeDelay = 100;     // fTimeToChargeWhenNoOneHasSeenSam(+ALKP), LastStand..
     double grenadeInterval = 75;  // grenade / flare intervals and delays
-    double huntTime = 150;        // m_fTimeToGoBackToPatrol, fSearchActiveDuration
+    double huntTime = 200;        // m_fTimeToGoBackToPatrol, fSearchActiveDuration
     int repositionMisses = 1;     // m_iMaxCriticalShootMisses (retail 2); < 1 = leave
     int suppressionBurst = 1;     // m_BurstTacticalSuppressFire steps up: Short -> Average -> Long
+    // [Aim] (the NPC hit model, npcconfig + class files [Echelon.EAIController])
+    double hitDelay = 70;         // m_fDelayBeforeICanHitSamUponVisible (retail 1.5 s, elite 1.0, thug 2.0)
+    double firstShotMin = 0.5;    // floor for m_fCombatShootDelay (retail 1.0, elite 0.2)
+    double coverFactor = 2;       // m_astShootingCoverageModifier factor at 60 % hidden (retail 1 = cover ignored)
+    double darkFactor = 1.5;      // m_fShootingShadowModifier (retail 1 = shadow ignored)
     // [Squad]
     bool squad = true;
     double scanInterval = 0.25;
@@ -183,6 +191,8 @@ const char* const kDefaultOverrides[][2] = {
     {"SEE_NPC_GET_SHOT", "fRange=1500.0"},
     // A body hitting the floor (retail 500).
     {"HEAR_BODY_FALL", "fRange=800.0"},
+    // A suppressed shot is still loud up close (retail 150 cm).
+    {"HEAR_SILENCED_GUNFIRE", "fRange=500.0"},
 };
 
 bool SectionExists(const char* sec) {
@@ -286,6 +296,10 @@ void LoadConfig() {
     c.huntTime = ReadNum("Tactics", "HuntTime", c.huntTime);
     c.repositionMisses = (int)ReadNum("Tactics", "RepositionMisses", c.repositionMisses);
     c.suppressionBurst = (int)ReadNum("Tactics", "SuppressionBurst", c.suppressionBurst);
+    c.hitDelay = ReadNum("Aim", "HitDelay", c.hitDelay);
+    c.firstShotMin = ReadNum("Aim", "FirstShotMin", c.firstShotMin);
+    c.coverFactor = ReadNum("Aim", "CoverFactor", c.coverFactor);
+    c.darkFactor = ReadNum("Aim", "DarkFactor", c.darkFactor);
     LoadOverrides();
 }
 
@@ -373,6 +387,7 @@ bool ReplaceLeadingNum(char* v, size_t cap, double (*fn)(double, double), double
 }
 double OpMul(double x, double f) { return x * f; }
 double OpSet(double, double v) { return v; }
+double OpMax(double x, double m) { return x > m ? x : m; }
 
 // Integer struct field ("iNbMaxFlank=1") + add, written as an integer, never below 0.
 bool AddIntField(char* v, size_t cap, const char* name, int add) {
@@ -424,6 +439,10 @@ enum Rule {
     R_HuntTime,
     R_Misses,
     R_SuppressBurst,
+    R_HitDelay,
+    R_FirstShot,
+    R_Cover,
+    R_Dark,
 };
 
 struct Target {
@@ -602,6 +621,25 @@ bool ApplyRule(Rule r, char* v, size_t cap) {
         static const char* const lv[] = {"eBurstType_Short", "eBurstType_Average", "eBurstType_Long"};
         return StepEnum(v, cap, lv, 3, c.suppressionBurst);
     }
+    case R_HitDelay: {
+        // Shots before this (after the player becomes visible) are deliberate misses.
+        if (!Pct(c.hitDelay)) return false;
+        static const char* const k[] = {"m_fDelayBeforeICanHitSamUponVisible"};
+        return ScaleFields(v, cap, k, 1, c.hitDelay / 100) > 0;
+    }
+    case R_FirstShot:
+        return c.firstShotMin >= 0 && ReplaceLeadingNum(v, cap, OpMax, c.firstShotMin);
+    case R_Cover: {
+        // One row per coverage step (m_fAmplitude = % of the player hidden). Factor > 1 = fewer hits.
+        double amp;
+        if (c.coverFactor < 0 || c.coverFactor == 1 || !GetFieldNum(v, "m_fAmplitude", &amp)) return false;
+        if (amp > 100) amp = 100;
+        double f = 1 + (c.coverFactor - 1) * amp / 60;
+        static const char* const k[] = {"m_fFactor"};
+        return amp > 0 && ScaleFields(v, cap, k, 1, f) > 0;
+    }
+    case R_Dark:
+        return c.darkFactor >= 0 && ReplaceLeadingNum(v, cap, OpSet, c.darkFactor);
     }
     return false;
 }
@@ -705,7 +743,8 @@ const char* RuleName(Rule r) {
     static const char* const n[] = {"VisionRange", "VisionRange", "DetectionTime", "SearchRadius", "GroupSearchDelay",
                                     "PropagationDelay", "SuppressRecovery", "SurpriseTime", "GrenadeUpgrade",
                                     "LKPPrediction", "SixthSense", "CheckBehind", "Reactions", "Tactics",
-                                    "HuntTime", "RepositionMisses", "SuppressionBurst"};
+                                    "HuntTime", "RepositionMisses", "SuppressionBurst", "HitDelay",
+                                    "FirstShotMin", "CoverFactor", "DarkFactor"};
     return (unsigned)r < sizeof(n) / sizeof(n[0]) ? n[r] : "?";
 }
 

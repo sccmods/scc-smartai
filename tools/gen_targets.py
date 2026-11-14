@@ -51,6 +51,11 @@ RULES = {
     "m_iMaxCriticalShootMisses": "R_Misses",
     "m_BurstTacticalSuppressFire": "R_SuppressBurst",
     "m_fCombatPropagationDelay": "R_Propagation",
+    # [Aim]: the NPC hit model
+    "m_sNPCShootingProfile": "R_HitDelay",
+    "m_fCombatShootDelay": "R_FirstShot",
+    "m_astShootingCoverageModifier": "R_Cover",
+    "m_fShootingShadowModifier": "R_Dark",
 }
 
 # Files whose NPCs are not guards (security cameras / lasers): left alone.
