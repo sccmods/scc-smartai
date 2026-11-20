@@ -1,0 +1,1402 @@
+# ConvictionSmartAI: the INI's ;@ text in every language the mod manager offers. UTF-8.
+# One group per English text (en=...), then each language. check-ini lists what is missing.
+
+en=SMARTER ENEMIES
+fr=ENNEMIS PLUS MALINS
+it=NEMICI PIÙ SVEGLI
+de=KLÜGERE GEGNER
+es=ENEMIGOS MÁS LISTOS
+nb=SMARTERE FIENDER
+nl=SLIMMERE VIJANDEN
+sv=SMARTARE FIENDER
+da=KLOGERE FJENDER
+ru=УМНЫЕ ВРАГИ
+uk=РОЗУМНІШІ ВОРОГИ
+zh=更聪明的敌人
+ar=أعداء أذكى
+
+en=Enemies see, search and fight smarter.
+fr=Les ennemis voient, cherchent et combattent plus intelligemment.
+it=I nemici vedono, cercano e combattono in modo più intelligente.
+de=Gegner sehen, suchen und kämpfen klüger.
+es=Los enemigos ven, buscan y combaten con más astucia.
+nb=Fiender ser, leter og kjemper smartere.
+nl=Vijanden kijken, zoeken en vechten slimmer.
+sv=Fiender ser, söker och strider smartare.
+da=Fjender ser, søger og kæmper klogere.
+ru=Враги умнее видят, ищут и сражаются.
+uk=Вороги розумніше бачать, шукають і б’ються.
+zh=敌人的观察、搜索和战斗更聪明。
+ar=يرى الأعداء ويبحثون ويقاتلون بذكاء أكبر.
+
+en=RELAXED
+fr=DÉTENDU
+it=RILASSATO
+de=ENTSPANNT
+es=RELAJADO
+nb=AVSLAPPET
+nl=ONTSPANNEN
+sv=AVSLAPPNAD
+da=AFSLAPPET
+ru=ЩАДЯЩИЙ
+uk=ПОБЛАЖЛИВІ
+zh=宽松
+ar=متساهل
+
+en=A little sharper than the normal game. Forgiving.
+fr=Un peu plus vifs que dans le jeu normal. Indulgent.
+it=Un po' più attenti del gioco normale. Permissivo.
+de=Etwas schärfer als das Originalspiel. Nachsichtig.
+es=Un poco más espabilados que en el juego normal. Permisivo.
+nb=Litt skarpere enn vanlig spill. Tilgivende.
+nl=Iets scherper dan de normale game. Vergevingsgezind.
+sv=Lite skarpare än det vanliga spelet. Förlåtande.
+da=Lidt skarpere end det normale spil. Tilgivende.
+ru=Чуть внимательнее, чем в обычной игре. Прощает ошибки.
+uk=Трохи пильніші, ніж у звичайній грі. Пробачають помилки.
+zh=比原版稍敏锐。容错较高。
+ar=أذكى قليلا من اللعبة الأصلية. متسامح.
+
+en=REALISTIC
+fr=RÉALISTE
+it=REALISTICO
+de=REALISTISCH
+es=REALISTA
+nb=REALISTISK
+nl=REALISTISCH
+sv=REALISTISK
+da=REALISTISK
+ru=РЕАЛИЗМ
+uk=РЕАЛІЗМ
+zh=写实
+ar=واقعي
+
+en=Trained guards: human reaction times, aim spoiled by cover and darkness, radio and flanking.
+fr=Gardes entraînés : réactions humaines, visée gênée par les couverts et l'obscurité, radio et débordements.
+it=Guardie addestrate: tempi di reazione umani, mira disturbata da coperture e buio, radio e aggiramenti.
+de=Ausgebildete Wachen: menschliche Reaktionszeiten, Zielen durch Deckung und Dunkelheit gestört, Funk und Flankieren.
+es=Guardias entrenados: reacciones humanas, puntería afectada por coberturas y oscuridad, radio y flanqueos.
+nb=Trente vakter: menneskelig reaksjonstid, sikte forstyrret av dekning og mørke, radio og flankering.
+nl=Getrainde bewakers: menselijke reactietijden, richten verstoord door dekking en duisternis, radio en flankeren.
+sv=Tränade vakter: mänsklig reaktionstid, sikte som störs av skydd och mörker, radio och flankering.
+da=Trænede vagter: menneskelige reaktionstider, sigte forstyrret af dækning og mørke, radio og flankering.
+ru=Обученная охрана: человеческая реакция, укрытия и темнота мешают целиться, рация и обходы с флангов.
+uk=Навчені охоронці: людська реакція, укриття й темрява збивають їм приціл, рація та обходи з флангу.
+zh=训练有素的守卫：人类反应时间，瞄准受掩体和黑暗干扰，会用无线电和包抄。
+ar=حراس مدربون: ردود فعل بشرية، وتصويب يضعفه الغطاء والظلام، واتصال لاسلكي والتفاف.
+
+en=HARDCORE
+fr=HARDCORE
+it=ESTREMO
+de=HARDCORE
+es=EXTREMO
+nb=HARDCORE
+nl=HARDCORE
+sv=HARDCORE
+da=HARDCORE
+ru=ХАРДКОР
+uk=ХАРДКОР
+zh=硬核
+ar=قاس
+
+en=Elite soldiers: quick, sharp-eared, accurate and relentless.
+fr=Soldats d'élite : rapides, à l'oreille fine, précis et implacables.
+it=Soldati d'élite: rapidi, dall'udito fine, precisi e implacabili.
+de=Elitesoldaten: schnell, hellhörig, treffsicher und unerbittlich.
+es=Soldados de élite: rápidos, de oído fino, precisos e implacables.
+nb=Elitesoldater: raske, lydhøre, treffsikre og nådeløse.
+nl=Elitesoldaten: snel, scherp van gehoor, nauwkeurig en meedogenloos.
+sv=Elitsoldater: snabba, lyhörda, träffsäkra och obevekliga.
+da=Elitesoldater: hurtige, skarphørende, præcise og ubarmhjertige.
+ru=Элитные бойцы: быстрые, чуткие, меткие и неотступные.
+uk=Елітні солдати: швидкі, з гострим слухом, влучні й невблаганні.
+zh=精锐士兵：迅速、耳尖、精准且穷追不舍。
+ar=جنود نخبة: سريعون، حادو السمع، دقيقون ولا يستسلمون.
+
+en=GUARD RADIO
+fr=RADIO DES GARDES
+it=RADIO DELLE GUARDIE
+de=FUNK DER WACHEN
+es=RADIO DE GUARDIAS
+nb=VAKTRADIO
+nl=RADIO BEWAKERS
+sv=VAKTRADIO
+da=VAGTRADIO
+ru=РАЦИЯ ОХРАНЫ
+uk=РАЦІЯ ОХОРОНЦІВ
+zh=守卫无线电
+ar=لاسلكي الحراس
+
+en=SIGHT RANGE
+fr=PORTÉE DE VUE
+it=RAGGIO VISIVO
+de=SICHTWEITE
+es=ALCANCE DE VISTA
+nb=SYNSVIDDE
+nl=ZICHTBEREIK
+sv=SYNHÅLL
+da=SYNSRÆKKEVIDDE
+ru=ДАЛЬНОСТЬ ЗРЕНИЯ
+uk=ДАЛЬНІСТЬ ЗОРУ
+zh=视距
+ar=مدى الرؤية
+
+en=How far guards can see you. 100 = normal.
+fr=Distance à laquelle les gardes peuvent vous voir. 100 = normal.
+it=Fino a che distanza le guardie ti vedono. 100 = normale.
+de=Wie weit Wachen dich sehen können. 100 = normal.
+es=Distancia a la que los guardias pueden verte. 100 = normal.
+nb=Hvor langt vakter kan se deg. 100 = normalt.
+nl=Hoe ver bewakers je kunnen zien. 100 = normaal.
+sv=Hur långt vakter kan se dig. 100 = normalt.
+da=Hvor langt vagter kan se dig. 100 = normal.
+ru=Как далеко охрана может вас видеть. 100 = обычно.
+uk=Як далеко охоронці можуть вас бачити. 100 = типово.
+zh=守卫能看到你的距离。100 = 正常。
+ar=المسافة التي يراك منها الحراس. 100 = عادي.
+
+en=TIME TO SPOT YOU
+fr=TEMPS DE REPÉRAGE
+it=TEMPO PER SCOPRIRTI
+de=ZEIT BIS ZUR ENTDECKUNG
+es=TIEMPO EN DETECTARTE
+nb=TID FØR DU BLIR SETT
+nl=TIJD TOT ONTDEKKING
+sv=TID TILL UPPTÄCKT
+da=TID TIL AT OPDAGE DIG
+ru=ВРЕМЯ ОБНАРУЖЕНИЯ
+uk=ЧАС ДО ВИЯВЛЕННЯ
+zh=发现所需时间
+ar=وقت اكتشافك
+
+en=How long guards take to spot you. Lower = faster.
+fr=Temps qu'il faut aux gardes pour vous repérer. Plus bas = plus rapide.
+it=Quanto ci mettono le guardie a scoprirti. Più basso = più veloce.
+de=Wie lange Wachen brauchen, um dich zu entdecken. Niedriger = schneller.
+es=Cuánto tardan los guardias en detectarte. Más bajo = más rápido.
+nb=Hvor lang tid vakter bruker på å oppdage deg. Lavere = raskere.
+nl=Hoe lang bewakers nodig hebben om je te ontdekken. Lager = sneller.
+sv=Hur lång tid vakter behöver för att upptäcka dig. Lägre = snabbare.
+da=Hvor længe vagter er om at opdage dig. Lavere = hurtigere.
+ru=Сколько времени нужно охране, чтобы вас заметить. Ниже = быстрее.
+uk=Скільки часу охоронцям треба, щоб помітити вас. Менше = швидше.
+zh=守卫发现你所需的时间。越低 = 越快。
+ar=الوقت الذي يحتاجه الحراس لاكتشافك. أقل = أسرع.
+
+en=HEARING RANGE
+fr=PORTÉE D'OUÏE
+it=RAGGIO UDITIVO
+de=HÖRWEITE
+es=ALCANCE DE OÍDO
+nb=HØREVIDDE
+nl=GEHOORBEREIK
+sv=HÖRSELRÄCKVIDD
+da=HØRERÆKKEVIDDE
+ru=ДАЛЬНОСТЬ СЛУХА
+uk=ДАЛЬНІСТЬ СЛУХУ
+zh=听觉范围
+ar=مدى السمع
+
+en=How far guards hear you. 100 = normal.
+fr=Distance à laquelle les gardes vous entendent. 100 = normal.
+it=Fino a che distanza le guardie ti sentono. 100 = normale.
+de=Wie weit Wachen dich hören. 100 = normal.
+es=Distancia a la que los guardias te oyen. 100 = normal.
+nb=Hvor langt vakter hører deg. 100 = normalt.
+nl=Hoe ver bewakers je horen. 100 = normaal.
+sv=Hur långt vakter hör dig. 100 = normalt.
+da=Hvor langt vagter kan høre dig. 100 = normal.
+ru=Как далеко охрана вас слышит. 100 = обычно.
+uk=Як далеко охоронці вас чують. 100 = типово.
+zh=守卫能听到你的距离。100 = 正常。
+ar=المسافة التي يسمعك منها الحراس. 100 = عادي.
+
+en=KEEP TRACKING YOU FOR
+fr=VOUS SUIVENT ENCORE PENDANT
+it=TI SEGUONO ANCORA PER
+de=VERFOLGUNG NACH SICHTVERLUST
+es=SIGUEN RASTREÁNDOTE DURANTE
+nb=FØLGER DEG VIDERE I
+nl=BLIJVEN JE VOLGEN
+sv=SPÅRAR DIG VIDARE I
+da=FØLGER DIG STADIG I
+ru=СЛЕДЯТ ЗА ВАМИ ЕЩЕ
+uk=СТЕЖАТЬ ЗА ВАМИ ЩЕ
+zh=持续追踪时长
+ar=مدة تعقبك
+
+en=How long guards still know where you are after losing sight.
+fr=Combien de temps les gardes savent encore où vous êtes après vous avoir perdu de vue.
+it=Per quanto le guardie sanno ancora dove sei dopo averti perso di vista.
+de=Wie lange Wachen noch wissen, wo du bist, nachdem sie dich aus den Augen verloren haben.
+es=Cuánto tiempo siguen sabiendo los guardias dónde estás tras perderte de vista.
+nb=Hvor lenge vakter fortsatt vet hvor du er etter at de mistet deg av syne.
+nl=Hoe lang bewakers nog weten waar je bent nadat ze je uit het oog verliezen.
+sv=Hur länge vakter fortfarande vet var du är efter att ha tappat dig ur sikte.
+da=Hvor længe vagter stadig ved, hvor du er, efter de har mistet dig af syne.
+ru=Сколько охрана еще знает, где вы, после того как потеряла вас из виду.
+uk=Скільки охоронці ще знають, де ви, після того як втратили вас з очей.
+zh=失去视线后，守卫仍知道你位置的时长。
+ar=المدة التي يبقى فيها الحراس يعرفون مكانك بعد أن يفقدوا رؤيتك.
+
+en=GUESS WHERE YOU WENT
+fr=DEVINER OÙ VOUS ALLEZ
+it=INTUISCONO DOVE VAI
+de=DEINEN WEG ERAHNEN
+es=DEDUCIR TU RUTA
+nb=GJETT HVOR DU GIKK
+nl=RADEN WAAR JE HEEN GING
+sv=GISSA VART DU GICK
+da=GÆT HVOR DU GIK HEN
+ru=УГАДЫВАНИЕ ПУТИ
+uk=ПЕРЕДБАЧЕННЯ МАРШРУТУ
+zh=预判你的去向
+ar=تخمين وجهتك
+
+en=How far ahead guards guess your path.
+fr=Jusqu'où les gardes anticipent votre trajet.
+it=Quanto in avanti le guardie prevedono il tuo percorso.
+de=Wie weit voraus Wachen deinen Weg erahnen.
+es=Hasta dónde prevén los guardias tu recorrido.
+nb=Hvor langt frem vakter gjetter ruten din.
+nl=Hoe ver vooruit bewakers je route inschatten.
+sv=Hur långt fram vakter gissar din väg.
+da=Hvor langt frem vagter gætter din vej.
+ru=Как далеко вперед охрана предугадывает ваш путь.
+uk=Як далеко вперед охоронці вгадують ваш шлях.
+zh=守卫预判你路线的距离。
+ar=إلى أي مدى يخمن الحراس مسارك مسبقا.
+
+en=SEARCH AREA
+fr=ZONE DE RECHERCHE
+it=AREA DI RICERCA
+de=SUCHGEBIET
+es=ZONA DE BÚSQUEDA
+nb=LETEOMRÅDE
+nl=ZOEKGEBIED
+sv=SÖKOMRÅDE
+da=SØGEOMRÅDE
+ru=ЗОНА ПОИСКА
+uk=ЗОНА ПОШУКУ
+zh=搜索范围
+ar=منطقة البحث
+
+en=How wide guards search for you.
+fr=Étendue de la zone où les gardes vous cherchent.
+it=Quanto è ampia la zona in cui le guardie ti cercano.
+de=Wie weiträumig Wachen nach dir suchen.
+es=Amplitud de la zona en la que te buscan los guardias.
+nb=Hvor bredt vakter leter etter deg.
+nl=Hoe breed bewakers naar je zoeken.
+sv=Hur brett vakter söker efter dig.
+da=Hvor bredt vagter leder efter dig.
+ru=Насколько широко охрана вас ищет.
+uk=Наскільки широко охоронці вас шукають.
+zh=守卫搜索你的范围。
+ar=مدى اتساع بحث الحراس عنك.
+
+en=SEARCH TIME
+fr=DURÉE DE RECHERCHE
+it=DURATA RICERCA
+de=SUCHDAUER
+es=TIEMPO DE BÚSQUEDA
+nb=LETETID
+nl=ZOEKTIJD
+sv=SÖKTID
+da=SØGETID
+ru=ВРЕМЯ ПОИСКА
+uk=ЧАС ПОШУКУ
+zh=搜索时长
+ar=وقت البحث
+
+en=How long guards keep searching.
+fr=Durée pendant laquelle les gardes continuent de chercher.
+it=Per quanto le guardie continuano a cercare.
+de=Wie lange Wachen weitersuchen.
+es=Cuánto tiempo siguen buscando los guardias.
+nb=Hvor lenge vakter fortsetter å lete.
+nl=Hoe lang bewakers blijven zoeken.
+sv=Hur länge vakter fortsätter söka.
+da=Hvor længe vagter bliver ved med at lede.
+ru=Как долго охрана продолжает поиск.
+uk=Скільки часу охоронці продовжують пошук.
+zh=守卫持续搜索的时间。
+ar=المدة التي يواصل فيها الحراس البحث.
+
+en=REACTION TIME
+fr=TEMPS DE RÉACTION
+it=TEMPO DI REAZIONE
+de=REAKTIONSZEIT
+es=TIEMPO DE REACCIÓN
+nb=REAKSJONSTID
+nl=REACTIETIJD
+sv=REAKTIONSTID
+da=REAKTIONSTID
+ru=ВРЕМЯ РЕАКЦИИ
+uk=ЧАС РЕАКЦІЇ
+zh=反应时间
+ar=وقت رد الفعل
+
+en=How quickly guards react. Lower = faster.
+fr=Vitesse de réaction des gardes. Plus bas = plus rapide.
+it=Quanto in fretta reagiscono le guardie. Più basso = più veloce.
+de=Wie schnell Wachen reagieren. Niedriger = schneller.
+es=Rapidez de reacción de los guardias. Más bajo = más rápido.
+nb=Hvor raskt vakter reagerer. Lavere = raskere.
+nl=Hoe snel bewakers reageren. Lager = sneller.
+sv=Hur snabbt vakter reagerar. Lägre = snabbare.
+da=Hvor hurtigt vagter reagerer. Lavere = hurtigere.
+ru=Как быстро реагирует охрана. Ниже = быстрее.
+uk=Як швидко реагують охоронці. Менше = швидше.
+zh=守卫的反应速度。越低 = 越快。
+ar=سرعة رد فعل الحراس. أقل = أسرع.
+
+en=GROUP SEARCH DELAY
+fr=DÉLAI DE RECHERCHE GROUPÉE
+it=RITARDO RICERCA DI GRUPPO
+de=VERZÖGERUNG GRUPPENSUCHE
+es=RETARDO DE BÚSQUEDA EN GRUPO
+nb=FORSINKELSE GRUPPELETING
+nl=VERTRAGING GROEPSZOEKTOCHT
+sv=FÖRDRÖJD GRUPPSÖKNING
+da=FORSINKET GRUPPESØGNING
+ru=ЗАДЕРЖКА ГРУППОВОГО ПОИСКА
+uk=ЗАТРИМКА ГРУПОВОГО ПОШУКУ
+zh=集体搜索延迟
+ar=تأخير البحث الجماعي
+
+en=How quickly guards join a search.
+fr=Rapidité avec laquelle les gardes rejoignent une recherche.
+it=Quanto in fretta le guardie si uniscono a una ricerca.
+de=Wie schnell Wachen sich einer Suche anschließen.
+es=Rapidez con la que los guardias se unen a una búsqueda.
+nb=Hvor raskt vakter blir med på en leting.
+nl=Hoe snel bewakers meedoen aan een zoektocht.
+sv=Hur snabbt vakter ansluter till en sökning.
+da=Hvor hurtigt vagter slutter sig til en søgning.
+ru=Как быстро охранники присоединяются к поиску.
+uk=Як швидко охоронці долучаються до пошуку.
+zh=守卫加入搜索的速度。
+ar=سرعة انضمام الحراس إلى البحث.
+
+en=CHANCE TO CHECK BEHIND
+fr=PROBABILITÉ DE REGARDER DERRIÈRE
+it=CONTROLLO ALLE SPALLE
+de=CHANCE FÜR BLICK NACH HINTEN
+es=PROBABILIDAD DE MIRAR ATRÁS
+nb=SJANSE FOR Å SJEKKE BAK
+nl=KANS OM ACHTER TE KIJKEN
+sv=CHANS ATT KOLLA BAKOM
+da=CHANCE FOR AT TJEKKE BAGUD
+ru=ШАНС ОГЛЯНУТЬСЯ
+uk=ШАНС ОЗИРНУТИСЯ
+zh=查看身后几率
+ar=احتمال النظر للخلف
+
+en=Chance a guard looks behind him. 0 to 1.
+fr=Probabilité qu'un garde regarde derrière lui. 0 à 1.
+it=Probabilità che una guardia si guardi alle spalle. Da 0 a 1.
+de=Chance, dass eine Wache hinter sich schaut. 0 bis 1.
+es=Probabilidad de que un guardia mire a su espalda. De 0 a 1.
+nb=Sjansen for at en vakt ser bak seg. 0 til 1.
+nl=Kans dat een bewaker achter zich kijkt. 0 tot 1.
+sv=Chans att en vakt tittar bakom sig. 0 till 1.
+da=Chancen for, at en vagt kigger bag sig. 0 til 1.
+ru=Вероятность, что охранник оглянется. От 0 до 1.
+uk=Шанс, що охоронець озирнеться. Від 0 до 1.
+zh=守卫回头查看的几率。0 到 1。
+ar=احتمال أن ينظر الحارس خلفه. من 0 إلى 1.
+
+en=ALERT SPREAD DELAY
+fr=DÉLAI DE PROPAGATION D'ALERTE
+it=RITARDO DIFFUSIONE ALLARME
+de=VERZÖGERUNG ALARMWEITERGABE
+es=RETARDO DE AVISO
+nb=FORSINKELSE VARSLING
+nl=VERTRAGING ALARMERING
+sv=FÖRDRÖJNING LARMSPRIDNING
+da=FORSINKET ALARMSPREDNING
+ru=ЗАДЕРЖКА ПЕРЕДАЧИ ТРЕВОГИ
+uk=ЗАТРИМКА ПЕРЕДАЧІ ТРИВОГИ
+zh=警报传递延迟
+ar=تأخير انتشار الإنذار
+
+en=How fast guards tell each other where you are.
+fr=Vitesse à laquelle les gardes se signalent votre position.
+it=Quanto in fretta le guardie si comunicano dove sei.
+de=Wie schnell Wachen einander mitteilen, wo du bist.
+es=Rapidez con la que los guardias se avisan de dónde estás.
+nb=Hvor fort vakter forteller hverandre hvor du er.
+nl=Hoe snel bewakers elkaar vertellen waar je bent.
+sv=Hur snabbt vakter berättar för varandra var du är.
+da=Hvor hurtigt vagter fortæller hinanden, hvor du er.
+ru=Как быстро охранники сообщают друг другу, где вы.
+uk=Як швидко охоронці повідомляють одне одному, де ви.
+zh=守卫互相通报你位置的速度。
+ar=سرعة إخبار الحراس بعضهم بعضا بمكانك.
+
+en=ALERT SPREAD RANGE
+fr=PORTÉE DE PROPAGATION D'ALERTE
+it=RAGGIO DIFFUSIONE ALLARME
+de=REICHWEITE ALARMWEITERGABE
+es=ALCANCE DE AVISO
+nb=VARSLINGSRADIUS
+nl=BEREIK ALARMERING
+sv=RÄCKVIDD LARMSPRIDNING
+da=RÆKKEVIDDE FOR ALARM
+ru=ДАЛЬНОСТЬ ПЕРЕДАЧИ ТРЕВОГИ
+uk=ДАЛЬНІСТЬ ПЕРЕДАЧІ ТРИВОГИ
+zh=警报传递范围
+ar=مدى انتشار الإنذار
+
+en=How far that warning reaches.
+fr=Portée de cet avertissement.
+it=Fin dove arriva quell'avviso.
+de=Wie weit diese Warnung reicht.
+es=Hasta dónde llega ese aviso.
+nb=Hvor langt den advarselen når.
+nl=Hoe ver die waarschuwing reikt.
+sv=Hur långt varningen når.
+da=Hvor langt den advarsel når.
+ru=Как далеко расходится это предупреждение.
+uk=Як далеко сягає це попередження.
+zh=该警报能传多远。
+ar=المسافة التي يصلها ذلك التحذير.
+
+en=SUPPRESSION RECOVERY
+fr=RÉCUPÉRATION SOUS LE FEU
+it=RECUPERO DA SOPPRESSIONE
+de=ERHOLUNG VOM NIEDERHALTEN
+es=RECUPERACIÓN DE SUPRESIÓN
+nb=OPP IGJEN UNDER ILD
+nl=HERSTEL ONDER VUUR
+sv=ÅTERHÄMTNING UNDER ELD
+da=GENOPRETNING UNDER ILD
+ru=ВОССТАНОВЛЕНИЕ ПОД ОГНЕМ
+uk=ВІДНОВЛЕННЯ ПІД ВОГНЕМ
+zh=压制恢复
+ar=التعافي من الإخماد
+
+en=How fast guards pop back up under fire.
+fr=Vitesse à laquelle les gardes ressortent de leur couvert sous le feu.
+it=Quanto in fretta le guardie si rialzano sotto il fuoco.
+de=Wie schnell Wachen unter Beschuss wieder auftauchen.
+es=Rapidez con la que los guardias vuelven a asomarse bajo fuego.
+nb=Hvor fort vakter kommer opp igjen under beskytning.
+nl=Hoe snel bewakers onder vuur weer opduiken.
+sv=Hur snabbt vakter tittar fram igen under beskjutning.
+da=Hvor hurtigt vagter dukker op igen under beskydning.
+ru=Как быстро охранники снова высовываются под огнем.
+uk=Як швидко охоронці знову висовуються під вогнем.
+zh=守卫在火力下重新探身的速度。
+ar=سرعة عودة الحراس للظهور تحت النيران.
+
+en=SURPRISE FREEZE
+fr=TEMPS DE SURPRISE
+it=BLOCCO PER SORPRESA
+de=SCHRECKSTARRE
+es=PARÁLISIS POR SORPRESA
+nb=STIVNER AV OVERRASKELSE
+nl=SCHRIKREACTIE
+sv=STELNAR AV ÖVERRASKNING
+da=OVERRASKELSESPAUSE
+ru=ОЦЕПЕНЕНИЕ
+uk=ЗАЦІПЕНІННЯ
+zh=受惊僵直
+ar=تجمد المفاجأة
+
+en=How long guards freeze when surprised.
+fr=Durée pendant laquelle les gardes se figent quand ils sont surpris.
+it=Per quanto le guardie restano immobili quando sono sorprese.
+de=Wie lange Wachen bei Überraschung erstarren.
+es=Cuánto tiempo se quedan paralizados los guardias por la sorpresa.
+nb=Hvor lenge vakter fryser når de blir overrasket.
+nl=Hoe lang bewakers verstijven als ze verrast worden.
+sv=Hur länge vakter stelnar när de blir överraskade.
+da=Hvor længe vagter stivner, når de bliver overrasket.
+ru=Как долго охранники цепенеют от неожиданности.
+uk=Скільки охоронці стоять заціпенілі від несподіванки.
+zh=守卫受惊时僵住的时长。
+ar=مدة تجمد الحراس عند مفاجأتهم.
+
+en=GRENADE ACCURACY
+fr=PRÉCISION DES GRENADES
+it=PRECISIONE GRANATE
+de=GRANATENGENAUIGKEIT
+es=PRECISIÓN CON GRANADAS
+nb=GRANATTREFFSIKKERHET
+nl=NAUWKEURIGHEID GRANATEN
+sv=GRANATPRECISION
+da=GRANATPRÆCISION
+ru=ТОЧНОСТЬ ГРАНАТ
+uk=ТОЧНІСТЬ ГРАНАТ
+zh=手雷精度
+ar=دقة القنابل
+
+en=RETAIL
+fr=D'ORIGINE
+it=ORIGINALE
+de=ORIGINAL
+es=ORIGINAL
+nb=ORIGINAL
+nl=ORIGINEEL
+sv=ORIGINAL
+da=ORIGINAL
+ru=КАК В ИГРЕ
+uk=ЯК У ГРІ
+zh=原版
+ar=الأصلي
+
+en=ONE STEP BETTER
+fr=UN CRAN AU-DESSUS
+it=UN LIVELLO MEGLIO
+de=EINE STUFE BESSER
+es=UN NIVEL MEJOR
+nb=ETT HAKK BEDRE
+nl=ÉÉN STAP BETER
+sv=ETT STEG BÄTTRE
+da=ET TRIN BEDRE
+ru=НА УРОВЕНЬ ВЫШЕ
+uk=НА РІВЕНЬ ВИЩЕ
+zh=提升一级
+ar=أفضل بدرجة
+
+en=ALL HIGH
+fr=TOUT AU MAX
+it=TUTTE ALTE
+de=ALLE HOCH
+es=TODAS ALTAS
+nb=ALT PÅ HØY
+nl=ALLES HOOG
+sv=ALLT PÅ HÖG
+da=ALT PÅ HØJ
+ru=МАКСИМУМ
+uk=МАКСИМУМ
+zh=全部最高
+ar=الكل عال
+
+en=How well enemies throw grenades.
+fr=Précision des lancers de grenades ennemis.
+it=Quanto bene i nemici lanciano le granate.
+de=Wie gut Gegner Granaten werfen.
+es=Lo bien que lanzan granadas los enemigos.
+nb=Hvor godt fiender kaster granater.
+nl=Hoe goed vijanden granaten gooien.
+sv=Hur bra fiender kastar granater.
+da=Hvor godt fjender kaster granater.
+ru=Насколько метко враги бросают гранаты.
+uk=Наскільки влучно вороги кидають гранати.
+zh=敌人投掷手雷的准确度。
+ar=مدى إتقان الأعداء لرمي القنابل.
+
+en=FLANKING
+fr=DÉBORDEMENT
+it=AGGIRAMENTO
+de=FLANKIEREN
+es=FLANQUEO
+nb=FLANKERING
+nl=FLANKEREN
+sv=FLANKERING
+da=FLANKERING
+ru=ОБХОД С ФЛАНГА
+uk=ОБХІД З ФЛАНГУ
+zh=包抄
+ar=الالتفاف
+
+en=Guards try to get around your side.
+fr=Les gardes tentent de vous prendre par le flanc.
+it=Le guardie cercano di prenderti sul fianco.
+de=Wachen versuchen, dir in die Flanke zu fallen.
+es=Los guardias intentan rodearte por los flancos.
+nb=Vakter prøver å komme seg rundt på siden av deg.
+nl=Bewakers proberen je van opzij te benaderen.
+sv=Vakter försöker ta sig runt och anfalla från sidan.
+da=Vagter prøver at komme rundt om din flanke.
+ru=Охрана пытается зайти вам во фланг.
+uk=Охоронці намагаються обійти вас збоку.
+zh=守卫试图绕到你的侧面。
+ar=يحاول الحراس الالتفاف على جانبك.
+
+en=EXTRA CHARGERS
+fr=ASSAILLANTS EN PLUS
+it=ASSALTATORI EXTRA
+de=MEHR STÜRMER
+es=MÁS ASALTANTES
+nb=FLERE STORMERE
+nl=EXTRA STORMERS
+sv=FLER SOM STORMAR
+da=EKSTRA STORMERE
+ru=БОЛЬШЕ ШТУРМОВИКОВ
+uk=БІЛЬШЕ ШТУРМОВИКІВ
+zh=更多冲锋守卫
+ar=مهاجمون إضافيون
+
+en=More guards rush your position.
+fr=Plus de gardes chargent votre position.
+it=Più guardie si lanciano sulla tua posizione.
+de=Mehr Wachen stürmen deine Position.
+es=Más guardias cargan contra tu posición.
+nb=Flere vakter stormer posisjonen din.
+nl=Meer bewakers bestormen je positie.
+sv=Fler vakter rusar mot din position.
+da=Flere vagter stormer din position.
+ru=Больше охранников бросается на вашу позицию.
+uk=Більше охоронців кидаються на вашу позицію.
+zh=更多守卫冲向你的位置。
+ar=حراس أكثر يندفعون نحو موقعك.
+
+en=FLANK DELAY
+fr=DÉLAI DE DÉBORDEMENT
+it=RITARDO AGGIRAMENTO
+de=FLANKIER-VERZÖGERUNG
+es=RETARDO DE FLANQUEO
+nb=FLANKEFORSINKELSE
+nl=VERTRAGING FLANKEREN
+sv=FLANKFÖRDRÖJNING
+da=VENT FØR FLANKERING
+ru=ЗАДЕРЖКА ОБХОДА
+uk=ЗАТРИМКА ОБХОДУ
+zh=包抄延迟
+ar=تأخير الالتفاف
+
+en=How long before guards try to flank.
+fr=Temps avant que les gardes tentent un débordement.
+it=Quanto aspettano le guardie prima di tentare l'aggiramento.
+de=Wie lange es dauert, bis Wachen flankieren.
+es=Cuánto tardan los guardias en intentar flanquear.
+nb=Hvor lenge før vakter prøver å flankere.
+nl=Hoe lang voordat bewakers proberen te flankeren.
+sv=Hur länge innan vakter försöker flankera.
+da=Hvor længe før vagter forsøger at flankere.
+ru=Через сколько охрана пытается обойти с фланга.
+uk=Скільки часу до спроби обходу з флангу.
+zh=守卫尝试包抄前的等待时间。
+ar=المدة قبل أن يحاول الحراس الالتفاف.
+
+en=CHARGE DELAY
+fr=DÉLAI DE CHARGE
+it=RITARDO CARICA
+de=STURM-VERZÖGERUNG
+es=RETARDO DE CARGA
+nb=STORMFORSINKELSE
+nl=VERTRAGING BESTORMEN
+sv=STORMFÖRDRÖJNING
+da=VENT FØR STORMANGREB
+ru=ЗАДЕРЖКА ШТУРМА
+uk=ЗАТРИМКА ШТУРМУ
+zh=冲锋延迟
+ar=تأخير الاندفاع
+
+en=How long before guards rush you.
+fr=Temps avant que les gardes vous chargent.
+it=Quanto aspettano le guardie prima di lanciarsi su di te.
+de=Wie lange es dauert, bis Wachen dich stürmen.
+es=Cuánto tardan los guardias en cargar contra ti.
+nb=Hvor lenge før vakter stormer mot deg.
+nl=Hoe lang voordat bewakers je bestormen.
+sv=Hur länge innan vakter rusar mot dig.
+da=Hvor længe før vagter stormer mod dig.
+ru=Через сколько охрана бросается на вас.
+uk=Скільки часу до того, як охоронці кинуться на вас.
+zh=守卫冲向你之前的等待时间。
+ar=المدة قبل أن يندفع الحراس نحوك.
+
+en=TIME BETWEEN GRENADES
+fr=TEMPS ENTRE GRENADES
+it=INTERVALLO GRANATE
+de=ZEIT ZWISCHEN GRANATEN
+es=TIEMPO ENTRE GRANADAS
+nb=TID MELLOM GRANATER
+nl=TIJD TUSSEN GRANATEN
+sv=TID MELLAN GRANATER
+da=TID MELLEM GRANATER
+ru=ИНТЕРВАЛ ГРАНАТ
+uk=ЧАС МІЖ ГРАНАТАМИ
+zh=手雷间隔
+ar=الوقت بين القنابل
+
+en=Lower = grenades more often.
+fr=Plus bas = grenades plus fréquentes.
+it=Più basso = granate più frequenti.
+de=Niedriger = häufiger Granaten.
+es=Más bajo = granadas más a menudo.
+nb=Lavere = granater oftere.
+nl=Lager = vaker granaten.
+sv=Lägre = granater oftare.
+da=Lavere = granater oftere.
+ru=Ниже = гранаты чаще.
+uk=Менше = гранати частіше.
+zh=越低 = 投弹越频繁。
+ar=أقل = قنابل أكثر تكرارا.
+
+en=HUNT TIME
+fr=DURÉE DE TRAQUE
+it=DURATA CACCIA
+de=JAGDDAUER
+es=TIEMPO DE CAZA
+nb=JAKTTID
+nl=JACHTTIJD
+sv=JAKTTID
+da=JAGTTID
+ru=ВРЕМЯ ОХОТЫ
+uk=ЧАС ПОЛЮВАННЯ
+zh=追捕时长
+ar=وقت المطاردة
+
+en=How long guards hunt you before giving up.
+fr=Combien de temps les gardes vous traquent avant d'abandonner.
+it=Per quanto le guardie ti danno la caccia prima di arrendersi.
+de=Wie lange Wachen dich jagen, bevor sie aufgeben.
+es=Cuánto tiempo te persiguen los guardias antes de rendirse.
+nb=Hvor lenge vakter jakter på deg før de gir opp.
+nl=Hoe lang bewakers op je jagen voordat ze opgeven.
+sv=Hur länge vakter jagar dig innan de ger upp.
+da=Hvor længe vagter jager dig, før de giver op.
+ru=Как долго охрана охотится на вас, прежде чем сдаться.
+uk=Скільки охоронці полюють на вас, перш ніж здатися.
+zh=守卫放弃前追捕你的时长。
+ar=مدة مطاردة الحراس لك قبل الاستسلام.
+
+en=MISSES BEFORE MOVING
+fr=TIRS RATÉS AVANT DÉPLACEMENT
+it=COLPI MANCATI PRIMA DI SPOSTARSI
+de=FEHLSCHÜSSE BIS STELLUNGSWECHSEL
+es=FALLOS ANTES DE MOVERSE
+nb=BOM FØR FLYTTING
+nl=MISSERS VOOR VERPLAATSEN
+sv=MISSAR FÖRE FLYTT
+da=FORBISKUD FØR FLYTNING
+ru=ПРОМАХОВ ДО СМЕНЫ ПОЗИЦИИ
+uk=ПРОМАХІВ ДО ЗМІНИ ПОЗИЦІЇ
+zh=转移前未命中数
+ar=طلقات طائشة قبل التحرك
+
+en=Missed shots before a guard changes position.
+fr=Tirs manqués avant qu'un garde change de position.
+it=Colpi mancati prima che una guardia cambi posizione.
+de=Fehlschüsse, bevor eine Wache die Stellung wechselt.
+es=Disparos fallados antes de que un guardia cambie de posición.
+nb=Bomskudd før en vakt bytter posisjon.
+nl=Gemiste schoten voordat een bewaker van positie wisselt.
+sv=Missade skott innan en vakt byter position.
+da=Forbiskud, før en vagt skifter position.
+ru=Сколько промахов, прежде чем охранник сменит позицию.
+uk=Промахи, після яких охоронець змінює позицію.
+zh=守卫转移位置前的未命中次数。
+ar=الطلقات الطائشة قبل أن يغير الحارس موقعه.
+
+en=LONGER COVER FIRE
+fr=TIR DE COUVERTURE PROLONGÉ
+it=FUOCO DI COPERTURA PIÙ LUNGO
+de=LÄNGERES DECKUNGSFEUER
+es=FUEGO DE COBERTURA MÁS LARGO
+nb=LENGRE DEKNINGSILD
+nl=LANGER DEKKINGSVUUR
+sv=LÄNGRE TÄCKELD
+da=LÆNGERE DÆKILD
+ru=ДОЛЬШЕ ПОДАВЛЯЮЩИЙ ОГОНЬ
+uk=ДОВШИЙ ВОГОНЬ ПРИКРИТТЯ
+zh=延长掩护射击
+ar=نيران تغطية أطول
+
+en=Guards shoot longer to pin you down.
+fr=Les gardes tirent plus longtemps pour vous clouer sur place.
+it=Le guardie sparano più a lungo per inchiodarti.
+de=Wachen schießen länger, um dich festzunageln.
+es=Los guardias disparan más tiempo para inmovilizarte.
+nb=Vakter skyter lenger for å holde deg nede.
+nl=Bewakers schieten langer om je vast te pinnen.
+sv=Vakter skjuter längre för att hålla dig nere.
+da=Vagter skyder længere for at holde dig nede.
+ru=Охрана дольше стреляет, чтобы прижать вас.
+uk=Охоронці стріляють довше, щоб притиснути вас.
+zh=守卫射击更久以压制你。
+ar=يطلق الحراس النار مدة أطول لتثبيتك.
+
+en=TIME BEFORE SHOTS HIT
+fr=DÉLAI AVANT DE TOUCHER
+it=TEMPO PRIMA DEI COLPI A SEGNO
+de=ZEIT BIS ZUM ERSTEN TREFFER
+es=TIEMPO HASTA ACERTAR
+nb=TID FØR SKUDD TREFFER
+nl=TIJD TOT SCHOTEN RAKEN
+sv=TID INNAN SKOTT TRÄFFAR
+da=TID FØR SKUD RAMMER
+ru=ВРЕМЯ ДО ПОПАДАНИЙ
+uk=ЧАС ДО ВЛУЧАНЬ
+zh=命中延迟
+ar=الوقت قبل إصابة الطلقات
+
+en=How long after spotting you guards start hitting you. Lower = sooner.
+fr=Temps après vous avoir repéré avant que les gardes vous touchent. Plus bas = plus tôt.
+it=Quanto dopo averti scoperto le guardie iniziano a colpirti. Più basso = prima.
+de=Wie lange nach deiner Entdeckung Wachen beginnen, dich zu treffen. Niedriger = früher.
+es=Cuánto tardan los guardias en acertarte tras detectarte. Más bajo = antes.
+nb=Hvor lang tid det går fra vakter ser deg til de begynner å treffe. Lavere = tidligere.
+nl=Hoe lang na je ontdekking bewakers je beginnen te raken. Lager = eerder.
+sv=Hur lång tid det tar från att vakter upptäcker dig tills de börjar träffa. Lägre = tidigare.
+da=Hvor længe der går, fra vagter opdager dig, til de begynder at ramme dig. Lavere = tidligere.
+ru=Через сколько после обнаружения охрана начинает попадать в вас. Ниже = раньше.
+uk=Через скільки часу після виявлення охоронці починають влучати. Менше = раніше.
+zh=守卫发现你后多久开始命中你。越低 = 越早。
+ar=المدة بعد اكتشافك قبل أن تبدأ طلقات الحراس بإصابتك. أقل = أبكر.
+
+en=FASTEST FIRST SHOT
+fr=PREMIER TIR LE PLUS RAPIDE
+it=PRIMO COLPO PIÙ RAPIDO
+de=SCHNELLSTER ERSTER SCHUSS
+es=PRIMER DISPARO MÁS RÁPIDO
+nb=RASKESTE FØRSTE SKUDD
+nl=SNELSTE EERSTE SCHOT
+sv=SNABBASTE FÖRSTA SKOTT
+da=HURTIGSTE FØRSTE SKUD
+ru=МИН. ВРЕМЯ ДО ВЫСТРЕЛА
+uk=НАЙШВИДШИЙ ПЕРШИЙ ПОСТРІЛ
+zh=最快首发
+ar=أسرع طلقة أولى
+
+en=No guard opens fire sooner than this after spotting you.
+fr=Aucun garde n'ouvre le feu plus tôt que ce délai après vous avoir repéré.
+it=Nessuna guardia apre il fuoco prima di questo tempo dopo averti scoperto.
+de=Keine Wache feuert nach deiner Entdeckung früher als nach dieser Zeit.
+es=Ningún guardia abre fuego antes de este tiempo tras detectarte.
+nb=Ingen vakt åpner ild tidligere enn dette etter å ha sett deg.
+nl=Geen bewaker opent na je ontdekking eerder dan dit het vuur.
+sv=Ingen vakt öppnar eld tidigare än så här efter att ha upptäckt dig.
+da=Ingen vagt åbner ild tidligere end dette efter at have opdaget dig.
+ru=Ни один охранник не открывает огонь раньше этого после обнаружения.
+uk=Жоден охоронець не відкриє вогонь раніше за цей час після виявлення.
+zh=守卫发现你后，开火不会早于此时间。
+ar=لا يطلق أي حارس النار قبل هذه المدة بعد اكتشافك.
+
+en=COVER PROTECTION
+fr=PROTECTION DES COUVERTS
+it=PROTEZIONE COPERTURA
+de=SCHUTZ DURCH DECKUNG
+es=PROTECCIÓN DE COBERTURA
+nb=DEKNINGSBESKYTTELSE
+nl=BESCHERMING DEKKING
+sv=SKYDDETS EFFEKT
+da=BESKYTTELSE I DÆKNING
+ru=ЗАЩИТА УКРЫТИЯ
+uk=ЗАХИСТ УКРИТТЯ
+zh=掩体保护
+ar=حماية الغطاء
+
+en=How much harder you are to hit behind cover. 1 = normal game.
+fr=À quel point vous êtes plus dur à toucher derrière un couvert. 1 = jeu normal.
+it=Quanto è più difficile colpirti dietro una copertura. 1 = gioco normale.
+de=Wie viel schwerer du hinter Deckung zu treffen bist. 1 = Originalspiel.
+es=Cuánto más difícil es acertarte tras una cobertura. 1 = juego normal.
+nb=Hvor mye vanskeligere du er å treffe bak dekning. 1 = vanlig spill.
+nl=Hoeveel moeilijker je achter dekking te raken bent. 1 = normale game.
+sv=Hur mycket svårare du är att träffa bakom skydd. 1 = vanligt spel.
+da=Hvor meget sværere du er at ramme bag dækning. 1 = normalt spil.
+ru=Насколько труднее попасть в вас за укрытием. 1 = как в игре.
+uk=Наскільки важче влучити у вас за укриттям. 1 = як у грі.
+zh=在掩体后你被命中的难度增加多少。1 = 原版。
+ar=مدى صعوبة إصابتك خلف الغطاء. 1 = اللعبة الأصلية.
+
+en=SHADOW PROTECTION
+fr=PROTECTION DE L'OMBRE
+it=PROTEZIONE OMBRA
+de=SCHUTZ DURCH SCHATTEN
+es=PROTECCIÓN DE SOMBRAS
+nb=SKYGGEBESKYTTELSE
+nl=BESCHERMING SCHADUW
+sv=SKUGGANS EFFEKT
+da=BESKYTTELSE I SKYGGE
+ru=ЗАЩИТА ТЕНИ
+uk=ЗАХИСТ ТІНІ
+zh=阴影保护
+ar=حماية الظل
+
+en=How much harder you are to hit in shadow. 1 = normal game.
+fr=À quel point vous êtes plus dur à toucher dans l'ombre. 1 = jeu normal.
+it=Quanto è più difficile colpirti nell'ombra. 1 = gioco normale.
+de=Wie viel schwerer du im Schatten zu treffen bist. 1 = Originalspiel.
+es=Cuánto más difícil es acertarte en la sombra. 1 = juego normal.
+nb=Hvor mye vanskeligere du er å treffe i skygge. 1 = vanlig spill.
+nl=Hoeveel moeilijker je in de schaduw te raken bent. 1 = normale game.
+sv=Hur mycket svårare du är att träffa i skugga. 1 = vanligt spel.
+da=Hvor meget sværere du er at ramme i skygge. 1 = normalt spil.
+ru=Насколько труднее попасть в вас в тени. 1 = как в игре.
+uk=Наскільки важче влучити у вас у тіні. 1 = як у грі.
+zh=在阴影中你被命中的难度增加多少。1 = 原版。
+ar=مدى صعوبة إصابتك في الظل. 1 = اللعبة الأصلية.
+
+en=GUARD RADIO CALLS
+fr=APPELS RADIO DES GARDES
+it=CHIAMATE RADIO GUARDIE
+de=FUNKRUFE DER WACHEN
+es=LLAMADAS POR RADIO
+nb=RADIOANROP MELLOM VAKTER
+nl=RADIOOPROEPEN BEWAKERS
+sv=RADIOANROP FRÅN VAKTER
+da=VAGTERNES RADIOKALD
+ru=ВЫЗОВЫ ПО РАЦИИ
+uk=ВИКЛИКИ ПО РАЦІЇ
+zh=守卫无线电呼叫
+ar=نداءات لاسلكي الحراس
+
+en=Guards radio each other for help.
+fr=Les gardes s'appellent à l'aide par radio.
+it=Le guardie chiedono aiuto via radio.
+de=Wachen funken einander um Hilfe an.
+es=Los guardias piden ayuda por radio.
+nb=Vakter ber hverandre om hjelp over radio.
+nl=Bewakers roepen elkaar per radio om hulp.
+sv=Vakter anropar varandra på radion för att få hjälp.
+da=Vagter kalder hinanden over radio efter hjælp.
+ru=Охранники вызывают помощь по рации.
+uk=Охоронці кличуть одне одного на допомогу по рації.
+zh=守卫通过无线电互相求援。
+ar=يطلب الحراس المساعدة من بعضهم عبر اللاسلكي.
+
+en=TIME BEFORE RADIOING
+fr=DÉLAI AVANT APPEL RADIO
+it=TEMPO PRIMA DELLA CHIAMATA
+de=ZEIT BIS ZUM FUNKRUF
+es=TIEMPO HASTA LLAMAR
+nb=TID FØR RADIOANROP
+nl=TIJD TOT RADIOOPROEP
+sv=TID INNAN RADIOANROP
+da=TID FØR RADIOKALD
+ru=ВРЕМЯ ДО ВЫЗОВА
+uk=ЧАС ДО ВИКЛИКУ
+zh=呼叫延迟
+ar=الوقت قبل النداء
+
+en=How long before a guard calls. Kill him first and no call.
+fr=Temps avant qu'un garde appelle. Tuez-le avant et il n'y a pas d'appel.
+it=Quanto aspetta una guardia prima di chiamare. Uccidila prima e non chiamerà.
+de=Wie lange es dauert, bis eine Wache funkt. Tötest du sie vorher, kommt kein Ruf.
+es=Cuánto tarda un guardia en llamar. Si lo matas antes, no hay llamada.
+nb=Hvor lenge før en vakt melder. Drep ham først, så kommer ingen melding.
+nl=Hoe lang voordat een bewaker oproept. Dood hem eerst en er komt geen oproep.
+sv=Hur länge innan en vakt anropar. Döda honom först så blir det inget anrop.
+da=Hvor længe før en vagt kalder. Dræb ham først, så kommer der intet kald.
+ru=Через сколько охранник выходит на связь. Убейте его раньше, и вызова не будет.
+uk=Скільки часу до виклику. Убийте охоронця раніше — виклику не буде.
+zh=守卫呼叫前的时间。抢先击杀则不会呼叫。
+ar=المدة قبل أن ينادي الحارس. اقتله أولا فلا نداء.
+
+en=CONTACT RADIUS
+fr=RAYON DE CONTACT
+it=RAGGIO CONTATTO
+de=KONTAKTRADIUS
+es=RADIO DE CONTACTO
+nb=KONTAKTRADIUS
+nl=CONTACTSTRAAL
+sv=KONTAKTRADIE
+da=KONTAKTRADIUS
+ru=РАДИУС КОНТАКТА
+uk=РАДІУС КОНТАКТУ
+zh=接敌呼叫半径
+ar=نطاق الاتصال
+
+en=How far a 'found him' call reaches.
+fr=Portée d'un appel signalant que vous êtes trouvé.
+it=Fin dove arriva una chiamata 'trovato'.
+de=Wie weit ein „Hab ihn“-Ruf reicht.
+es=Hasta dónde llega una llamada de 'lo tengo'.
+nb=Hvor langt en «funnet ham»-melding når.
+nl=Hoe ver een oproep 'ik heb hem' reikt.
+sv=Hur långt ett anrop om fiendekontakt når.
+da=Hvor langt et 'fundet ham'-kald når.
+ru=Как далеко слышен вызов «нашел его».
+uk=Як далеко сягає виклик «знайшов його».
+zh=“发现目标”呼叫的传播距离。
+ar=المسافة التي يصلها نداء «وجدته».
+
+en=GUARDS SENT ON CONTACT
+fr=GARDES ENVOYÉS AU CONTACT
+it=GUARDIE INVIATE AL CONTATTO
+de=WACHEN BEI KONTAKT
+es=GUARDIAS ENVIADOS AL CONTACTO
+nb=VAKTER SENDT VED KONTAKT
+nl=BEWAKERS BIJ CONTACT
+sv=VAKTER VID KONTAKT
+da=VAGTER SENDT VED KONTAKT
+ru=ОХРАННИКОВ НА КОНТАКТ
+uk=ОХОРОНЦІВ НА КОНТАКТ
+zh=接敌派出守卫数
+ar=الحراس المرسلون عند الاتصال
+
+en=Guards that come to a 'found him' call.
+fr=Gardes qui répondent à un appel signalant que vous êtes trouvé.
+it=Guardie che rispondono a una chiamata 'trovato'.
+de=Wachen, die auf einen „Hab ihn“-Ruf kommen.
+es=Guardias que acuden a una llamada de 'lo tengo'.
+nb=Vakter som kommer på en «funnet ham»-melding.
+nl=Bewakers die op een oproep 'ik heb hem' afkomen.
+sv=Vakter som kommer vid ett kontaktanrop.
+da=Vagter, der kommer ved et 'fundet ham'-kald.
+ru=Сколько охранников приходит на вызов «нашел его».
+uk=Скільки охоронців приходить на виклик «знайшов його».
+zh=响应“发现目标”呼叫而来的守卫数。
+ar=الحراس الذين يلبون نداء «وجدته».
+
+en=CONTACT COOLDOWN
+fr=ATTENTE ENTRE CONTACTS
+it=ATTESA CONTATTO
+de=KONTAKT-ABKLINGZEIT
+es=ESPERA ENTRE CONTACTOS
+nb=VENTETID FOR KONTAKT
+nl=WACHTTIJD CONTACT
+sv=VÄNTETID KONTAKT
+da=KONTAKTVENTETID
+ru=ПАУЗА МЕЖДУ КОНТАКТАМИ
+uk=ПАУЗА МІЖ КОНТАКТАМИ
+zh=接敌呼叫冷却
+ar=فاصل الاتصال
+
+en=Wait before the same guard calls again.
+fr=Attente avant que le même garde rappelle.
+it=Attesa prima che la stessa guardia chiami di nuovo.
+de=Wartezeit, bevor dieselbe Wache erneut ruft.
+es=Espera antes de que el mismo guardia vuelva a llamar.
+nb=Ventetid før samme vakt melder igjen.
+nl=Wachttijd voordat dezelfde bewaker weer oproept.
+sv=Väntan innan samma vakt anropar igen.
+da=Ventetid, før den samme vagt kalder igen.
+ru=Пауза, прежде чем тот же охранник вызовет снова.
+uk=Очікування, перш ніж той самий охоронець викличе знову.
+zh=同一守卫再次呼叫前的等待时间。
+ar=الانتظار قبل أن ينادي الحارس نفسه مجددا.
+
+en=PINCER MOVES
+fr=PRISE EN TENAILLE
+it=MANOVRE A TENAGLIA
+de=ZANGENANGRIFFE
+es=MOVIMIENTOS EN PINZA
+nb=KNIPETANGSMANØVRE
+nl=TANGBEWEGINGEN
+sv=TÅNGRÖRELSER
+da=KNIBTANGSMANØVRER
+ru=КЛЕЩИ
+uk=КЛІЩІ
+zh=钳形攻势
+ar=حركات الكماشة
+
+en=Guards come at you from both sides.
+fr=Les gardes arrivent sur vous des deux côtés.
+it=Le guardie ti attaccano da entrambi i lati.
+de=Wachen kommen von beiden Seiten auf dich zu.
+es=Los guardias te atacan por ambos lados.
+nb=Vakter kommer mot deg fra begge sider.
+nl=Bewakers komen van twee kanten op je af.
+sv=Vakter kommer mot dig från båda sidor.
+da=Vagter angriber dig fra begge sider.
+ru=Охрана заходит к вам с двух сторон.
+uk=Охоронці заходять на вас з обох боків.
+zh=守卫从两侧包夹你。
+ar=يهاجمك الحراس من الجانبين.
+
+en=PINCER WIDTH
+fr=LARGEUR DE TENAILLE
+it=AMPIEZZA TENAGLIA
+de=ZANGENBREITE
+es=AMPLITUD DE LA PINZA
+nb=KNIPETANGBREDDE
+nl=BREEDTE TANG
+sv=TÅNGBREDD
+da=KNIBTANGSBREDDE
+ru=ШИРИНА КЛЕЩЕЙ
+uk=ШИРИНА КЛІЩІВ
+zh=钳形宽度
+ar=عرض الكماشة
+
+en=How wide guards spread out to your sides.
+fr=Écartement des gardes sur vos flancs.
+it=Quanto si allargano le guardie ai tuoi lati.
+de=Wie weit Wachen sich zu deinen Seiten verteilen.
+es=Cuánto se abren los guardias hacia tus lados.
+nb=Hvor bredt vakter sprer seg ut til sidene dine.
+nl=Hoe breed bewakers zich naar je flanken verspreiden.
+sv=Hur brett vakter sprider ut sig mot dina sidor.
+da=Hvor bredt vagter spreder sig ud til dine sider.
+ru=Насколько широко охрана расходится по сторонам от вас.
+uk=Наскільки широко охоронці розходяться по боках від вас.
+zh=守卫向你两侧展开的宽度。
+ar=مدى انتشار الحراس على جانبيك.
+
+en=ALERT RADIUS
+fr=RAYON D'ALERTE
+it=RAGGIO ALLARME
+de=ALARMRADIUS
+es=RADIO DE ALERTA
+nb=VARSELRADIUS
+nl=ALARMSTRAAL
+sv=LARMRADIE
+da=ALARMRADIUS
+ru=РАДИУС ТРЕВОГИ
+uk=РАДІУС ТРИВОГИ
+zh=警戒呼叫半径
+ar=نطاق الإنذار
+
+en=How far a searching guard's call reaches.
+fr=Portée de l'appel d'un garde qui vous cherche.
+it=Fin dove arriva la chiamata di una guardia in ricerca.
+de=Wie weit der Ruf einer suchenden Wache reicht.
+es=Hasta dónde llega la llamada de un guardia que busca.
+nb=Hvor langt en letende vakts melding når.
+nl=Hoe ver de oproep van een zoekende bewaker reikt.
+sv=Hur långt en sökande vakts anrop når.
+da=Hvor langt en søgende vagts kald når.
+ru=Как далеко слышен вызов ищущего охранника.
+uk=Як далеко сягає виклик охоронця, що шукає.
+zh=搜索中守卫的呼叫传播距离。
+ar=المسافة التي يصلها نداء الحارس الباحث.
+
+en=GUARDS SENT ON ALERT
+fr=GARDES ENVOYÉS EN ALERTE
+it=GUARDIE INVIATE ALL'ALLARME
+de=WACHEN BEI ALARM
+es=GUARDIAS ENVIADOS EN ALERTA
+nb=VAKTER SENDT VED VARSEL
+nl=BEWAKERS BIJ ALARM
+sv=VAKTER VID LARM
+da=VAGTER SENDT VED ALARM
+ru=ОХРАННИКОВ НА ТРЕВОГУ
+uk=ОХОРОНЦІВ НА ТРИВОГУ
+zh=警戒派出守卫数
+ar=الحراس المرسلون عند الإنذار
+
+en=Guards that join a search call.
+fr=Gardes qui répondent à un appel de recherche.
+it=Guardie che rispondono a una chiamata di ricerca.
+de=Wachen, die einem Suchruf folgen.
+es=Guardias que se unen a una llamada de búsqueda.
+nb=Vakter som blir med på en letemelding.
+nl=Bewakers die op een zoekoproep afkomen.
+sv=Vakter som ansluter till ett sökanrop.
+da=Vagter, der deltager i et søgekald.
+ru=Сколько охранников откликается на вызов к поиску.
+uk=Скільки охоронців відгукується на виклик до пошуку.
+zh=响应搜索呼叫的守卫数。
+ar=الحراس الذين ينضمون إلى نداء البحث.
+
+en=ALERT COOLDOWN
+fr=ATTENTE ENTRE ALERTES
+it=ATTESA ALLARME
+de=ALARM-ABKLINGZEIT
+es=ESPERA ENTRE ALERTAS
+nb=VENTETID FOR VARSEL
+nl=WACHTTIJD ALARM
+sv=VÄNTETID LARM
+da=ALARMVENTETID
+ru=ПАУЗА МЕЖДУ ТРЕВОГАМИ
+uk=ПАУЗА МІЖ ТРИВОГАМИ
+zh=警戒冷却
+ar=فاصل الإنذار
+
+en=Wait between search calls in one area.
+fr=Attente entre deux appels de recherche dans une même zone.
+it=Attesa tra le chiamate di ricerca in una stessa area.
+de=Wartezeit zwischen Suchrufen in einem Gebiet.
+es=Espera entre llamadas de búsqueda en una misma zona.
+nb=Ventetid mellom letemeldinger i ett område.
+nl=Wachttijd tussen zoekoproepen in één gebied.
+sv=Väntan mellan sökanrop i ett område.
+da=Ventetid mellem søgekald i ét område.
+ru=Пауза между вызовами к поиску в одной зоне.
+uk=Очікування між викликами пошуку в одній зоні.
+zh=同一区域内搜索呼叫之间的等待时间。
+ar=الانتظار بين نداءات البحث في المنطقة نفسها.
+
+en=MISSED CHECK-INS
+fr=CONTACTS RADIO MANQUÉS
+it=RAPPORTI RADIO MANCATI
+de=VERPASSTE MELDUNGEN
+es=AVISOS PERDIDOS
+nb=UTEBLITTE RAPPORTER
+nl=GEMISTE MELDINGEN
+sv=MISSADE RAPPORTER
+da=UDEBLEVNE MELDINGER
+ru=ПРОПУЩЕННЫЕ ДОКЛАДЫ
+uk=ПРОПУЩЕНІ ДОПОВІДІ
+zh=失联查看
+ar=البلاغات الفائتة
+
+en=A guard killed unseen is missed, and someone checks on him.
+fr=Un garde tué sans témoin finit par manquer à l'appel, et quelqu'un vient voir.
+it=Una guardia uccisa senza testimoni non risponde più e qualcuno va a controllare.
+de=Eine unbemerkt getötete Wache wird vermisst, und jemand sieht nach ihr.
+es=Se echa en falta a un guardia muerto sin testigos y alguien va a comprobarlo.
+nb=En vakt drept uten å bli sett blir savnet, og noen går for å sjekke ham.
+nl=Een ongezien gedode bewaker wordt gemist en iemand komt kijken.
+sv=En vakt som dödas osedd saknas, och någon går och kollar till honom.
+da=En vagt, der dræbes uset, bliver savnet, og nogen tjekker op på ham.
+ru=Незаметно убитого охранника хватятся, и кто-то придет проверить.
+uk=Відсутність непомітно вбитого охоронця помітять, і хтось прийде перевірити.
+zh=被暗中击杀的守卫会失联，有人前去查看。
+ar=يلاحظ الآخرون غياب الحارس المقتول خفية، فيأتي أحدهم لتفقده.
+
+en=CHECK-IN AFTER
+fr=ABSENCE REMARQUÉE APRÈS
+it=RAPPORTO RADIO DOPO
+de=MELDUNG NACH
+es=AVISO PERDIDO TRAS
+nb=RAPPORT SAVNES ETTER
+nl=MELDING NA
+sv=SAKNAS EFTER
+da=SAVNET EFTER
+ru=ДОКЛАД ЧЕРЕЗ
+uk=ДОПОВІДЬ ЧЕРЕЗ
+zh=失联判定时间
+ar=البلاغ بعد
+
+en=How long before a dead guard is missed.
+fr=Temps avant qu'on remarque l'absence d'un garde mort.
+it=Quanto tempo prima che si noti l'assenza di una guardia morta.
+de=Wie lange es dauert, bis eine tote Wache vermisst wird.
+es=Cuánto tardan en echar en falta a un guardia muerto.
+nb=Hvor lenge før en død vakt blir savnet.
+nl=Hoe lang voordat een dode bewaker wordt gemist.
+sv=Hur länge innan en död vakt saknas.
+da=Hvor længe før en død vagt bliver savnet.
+ru=Через сколько хватятся убитого охранника.
+uk=Через скільки часу помітять відсутність убитого охоронця.
+zh=守卫阵亡多久后被视为失联。
+ar=المدة قبل ملاحظة غياب الحارس الميت.
+
+en=CHECK-IN RADIUS
+fr=RAYON DE VÉRIFICATION
+it=RAGGIO RAPPORTO RADIO
+de=MELDERADIUS
+es=RADIO DE COMPROBACIÓN
+nb=RAPPORTRADIUS
+nl=MELDINGSSTRAAL
+sv=KONTROLLRADIE
+da=MELDINGSRADIUS
+ru=РАДИУС ДОКЛАДА
+uk=РАДІУС ДОПОВІДІ
+zh=查看半径
+ar=نطاق التفقد
+
+en=How close a guard must be to go check.
+fr=Distance maximale pour qu'un garde aille vérifier.
+it=Quanto vicina deve essere una guardia per andare a controllare.
+de=Wie nah eine Wache sein muss, um nachzusehen.
+es=A qué distancia debe estar un guardia para ir a comprobar.
+nb=Hvor nær en vakt må være for å sjekke.
+nl=Hoe dichtbij een bewaker moet zijn om te gaan kijken.
+sv=Hur nära en vakt måste vara för att gå och kolla.
+da=Hvor tæt en vagt skal være for at tjekke efter.
+ru=Как близко должен быть охранник, чтобы пойти проверить.
+uk=Як близько має бути охоронець, щоб піти перевірити.
+zh=守卫需在多近才会前去查看。
+ar=مدى القرب اللازم ليذهب الحارس للتفقد.
+
+en=MAN DOWN BACKUP
+fr=RENFORTS HOMME À TERRE
+it=RINFORZI UOMO A TERRA
+de=HILFE: MANN AM BODEN
+es=REFUERZOS POR BAJA
+nb=HJELP VED MANN NEDE
+nl=VERSTERKING BIJ MAN NEER
+sv=FÖRSTÄRKNING VID MAN NERE
+da=HJÆLP VED MAND NEDE
+ru=ПОДМОГА ПРИ ПОТЕРЕ
+uk=ПІДМОГА ДО ЗАГИБЛОГО
+zh=有人倒下增援
+ar=دعم عند سقوط زميل
+
+en=Nearby guards come when one is killed in sight of others.
+fr=Les gardes proches accourent quand l'un d'eux est tué sous les yeux des autres.
+it=Le guardie vicine accorrono quando una viene uccisa davanti alle altre.
+de=Wachen in der Nähe kommen, wenn eine vor den Augen anderer getötet wird.
+es=Los guardias cercanos acuden cuando matan a uno a la vista de otros.
+nb=Vakter i nærheten kommer når en blir drept mens andre ser det.
+nl=Bewakers in de buurt komen als er een wordt gedood in het zicht van anderen.
+sv=Vakter i närheten kommer när en vakt dödas inför andra.
+da=Vagter i nærheden kommer, når en bliver dræbt for øjnene af andre.
+ru=Ближние охранники приходят, когда одного убивают на глазах у других.
+uk=Охоронці поблизу приходять, коли когось убивають на очах в інших.
+zh=有守卫在他人视线中被杀时，附近守卫会赶来。
+ar=يأتي الحراس القريبون عندما يقتل أحدهم أمام الآخرين.
+
+en=BACKUP RADIUS
+fr=RAYON DES RENFORTS
+it=RAGGIO RINFORZI
+de=HILFERADIUS
+es=RADIO DE REFUERZOS
+nb=FORSTERKNINGSRADIUS
+nl=VERSTERKINGSSTRAAL
+sv=FÖRSTÄRKNINGSRADIE
+da=FORSTÆRKNINGSRADIUS
+ru=РАДИУС ПОДМОГИ
+uk=РАДІУС ПІДМОГИ
+zh=增援半径
+ar=نطاق الدعم
+
+en=How far a man-down call reaches.
+fr=Portée d'un appel homme à terre.
+it=Fin dove arriva una chiamata 'uomo a terra'.
+de=Wie weit ein „Mann am Boden“-Ruf reicht.
+es=Hasta dónde llega una llamada de hombre caído.
+nb=Hvor langt en mann nede-melding når.
+nl=Hoe ver een oproep 'man neer' reikt.
+sv=Hur långt ett man nere-anrop når.
+da=Hvor langt et 'mand nede'-kald når.
+ru=Как далеко слышен вызов о потере.
+uk=Як далеко сягає виклик про загиблого.
+zh=“有人倒下”呼叫的传播距离。
+ar=المسافة التي يصلها نداء سقوط زميل.
+
+en=BACKUP GUARDS
+fr=GARDES EN RENFORT
+it=GUARDIE DI RINFORZO
+de=HELFENDE WACHEN
+es=GUARDIAS DE REFUERZO
+nb=FORSTERKNINGSVAKTER
+nl=VERSTERKINGSBEWAKERS
+sv=FÖRSTÄRKNINGSVAKTER
+da=FORSTÆRKNINGSVAGTER
+ru=ОХРАННИКОВ НА ПОДМОГУ
+uk=ОХОРОНЦІВ НА ПІДМОГУ
+zh=增援守卫数
+ar=حراس الدعم
+
+en=Guards that come to a man-down call.
+fr=Gardes qui répondent à un appel homme à terre.
+it=Guardie che rispondono a una chiamata 'uomo a terra'.
+de=Wachen, die auf einen „Mann am Boden“-Ruf kommen.
+es=Guardias que acuden a una llamada de hombre caído.
+nb=Vakter som kommer på en mann nede-melding.
+nl=Bewakers die op een oproep 'man neer' afkomen.
+sv=Vakter som kommer vid ett man nere-anrop.
+da=Vagter, der kommer ved et 'mand nede'-kald.
+ru=Сколько охранников приходит на вызов о потере.
+uk=Скільки охоронців приходить на виклик про загиблого.
+zh=响应“有人倒下”呼叫的守卫数。
+ar=الحراس الذين يلبون نداء سقوط زميل.
+
+en=BACKUP COOLDOWN
+fr=ATTENTE ENTRE RENFORTS
+it=ATTESA RINFORZI
+de=HILFE-ABKLINGZEIT
+es=ESPERA ENTRE REFUERZOS
+nb=VENTETID FOR FORSTERKNING
+nl=WACHTTIJD VERSTERKING
+sv=VÄNTETID FÖRSTÄRKNING
+da=FORSTÆRKNINGSVENTETID
+ru=ПАУЗА ПОДМОГИ
+uk=ПАУЗА ПІДМОГИ
+zh=增援冷却
+ar=فاصل الدعم
+
+en=Wait between man-down calls.
+fr=Attente entre deux appels homme à terre.
+it=Attesa tra le chiamate 'uomo a terra'.
+de=Wartezeit zwischen „Mann am Boden“-Rufen.
+es=Espera entre llamadas de hombre caído.
+nb=Ventetid mellom mann nede-meldinger.
+nl=Wachttijd tussen oproepen 'man neer'.
+sv=Väntan mellan man nere-anrop.
+da=Ventetid mellem 'mand nede'-kald.
+ru=Пауза между вызовами о потере.
+uk=Очікування між викликами про загиблого.
+zh=“有人倒下”呼叫之间的等待时间。
+ar=الانتظار بين نداءات سقوط زميل.
