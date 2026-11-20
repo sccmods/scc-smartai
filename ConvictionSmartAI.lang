@@ -13,7 +13,6 @@ da=KLOGERE FJENDER
 ru=УМНЫЕ ВРАГИ
 uk=РОЗУМНІШІ ВОРОГИ
 zh=更聪明的敌人
-ar=أعداء أذكى
 
 en=Enemies see, search and fight smarter.
 fr=Les ennemis voient, cherchent et combattent plus intelligemment.
@@ -27,7 +26,6 @@ da=Fjender ser, søger og kæmper klogere.
 ru=Враги умнее видят, ищут и сражаются.
 uk=Вороги розумніше бачать, шукають і б’ються.
 zh=敌人的观察、搜索和战斗更聪明。
-ar=يرى الأعداء ويبحثون ويقاتلون بذكاء أكبر.
 
 en=RELAXED
 fr=DÉTENDU
@@ -41,7 +39,6 @@ da=AFSLAPPET
 ru=ЩАДЯЩИЙ
 uk=ПОБЛАЖЛИВІ
 zh=宽松
-ar=متساهل
 
 en=A little sharper than the normal game. Forgiving.
 fr=Un peu plus vifs que dans le jeu normal. Indulgent.
@@ -55,7 +52,6 @@ da=Lidt skarpere end det normale spil. Tilgivende.
 ru=Чуть внимательнее, чем в обычной игре. Прощает ошибки.
 uk=Трохи пильніші, ніж у звичайній грі. Пробачають помилки.
 zh=比原版稍敏锐。容错较高。
-ar=أذكى قليلا من اللعبة الأصلية. متسامح.
 
 en=REALISTIC
 fr=RÉALISTE
@@ -69,7 +65,6 @@ da=REALISTISK
 ru=РЕАЛИЗМ
 uk=РЕАЛІЗМ
 zh=写实
-ar=واقعي
 
 en=Trained guards: human reaction times, aim spoiled by cover and darkness, radio and flanking.
 fr=Gardes entraînés : réactions humaines, visée gênée par les couverts et l'obscurité, radio et débordements.
@@ -83,7 +78,6 @@ da=Trænede vagter: menneskelige reaktionstider, sigte forstyrret af dækning og
 ru=Обученная охрана: человеческая реакция, укрытия и темнота мешают целиться, рация и обходы с флангов.
 uk=Навчені охоронці: людська реакція, укриття й темрява збивають їм приціл, рація та обходи з флангу.
 zh=训练有素的守卫：人类反应时间，瞄准受掩体和黑暗干扰，会用无线电和包抄。
-ar=حراس مدربون: ردود فعل بشرية، وتصويب يضعفه الغطاء والظلام، واتصال لاسلكي والتفاف.
 
 en=HARDCORE
 fr=HARDCORE
@@ -97,7 +91,6 @@ da=HARDCORE
 ru=ХАРДКОР
 uk=ХАРДКОР
 zh=硬核
-ar=قاس
 
 en=Elite soldiers: quick, sharp-eared, accurate and relentless.
 fr=Soldats d'élite : rapides, à l'oreille fine, précis et implacables.
@@ -111,7 +104,6 @@ da=Elitesoldater: hurtige, skarphørende, præcise og ubarmhjertige.
 ru=Элитные бойцы: быстрые, чуткие, меткие и неотступные.
 uk=Елітні солдати: швидкі, з гострим слухом, влучні й невблаганні.
 zh=精锐士兵：迅速、耳尖、精准且穷追不舍。
-ar=جنود نخبة: سريعون، حادو السمع، دقيقون ولا يستسلمون.
 
 en=GUARD RADIO
 fr=RADIO DES GARDES
@@ -125,7 +117,6 @@ da=VAGTRADIO
 ru=РАЦИЯ ОХРАНЫ
 uk=РАЦІЯ ОХОРОНЦІВ
 zh=守卫无线电
-ar=لاسلكي الحراس
 
 en=SIGHT RANGE
 fr=PORTÉE DE VUE
@@ -139,7 +130,6 @@ da=SYNSRÆKKEVIDDE
 ru=ДАЛЬНОСТЬ ЗРЕНИЯ
 uk=ДАЛЬНІСТЬ ЗОРУ
 zh=视距
-ar=مدى الرؤية
 
 en=How far guards can see you. 100 = normal.
 fr=Distance à laquelle les gardes peuvent vous voir. 100 = normal.
@@ -153,7 +143,6 @@ da=Hvor langt vagter kan se dig. 100 = normal.
 ru=Как далеко охрана может вас видеть. 100 = обычно.
 uk=Як далеко охоронці можуть вас бачити. 100 = типово.
 zh=守卫能看到你的距离。100 = 正常。
-ar=المسافة التي يراك منها الحراس. 100 = عادي.
 
 en=TIME TO SPOT YOU
 fr=TEMPS DE REPÉRAGE
@@ -167,7 +156,6 @@ da=TID TIL AT OPDAGE DIG
 ru=ВРЕМЯ ОБНАРУЖЕНИЯ
 uk=ЧАС ДО ВИЯВЛЕННЯ
 zh=发现所需时间
-ar=وقت اكتشافك
 
 en=How long guards take to spot you. Lower = faster.
 fr=Temps qu'il faut aux gardes pour vous repérer. Plus bas = plus rapide.
@@ -181,7 +169,6 @@ da=Hvor længe vagter er om at opdage dig. Lavere = hurtigere.
 ru=Сколько времени нужно охране, чтобы вас заметить. Ниже = быстрее.
 uk=Скільки часу охоронцям треба, щоб помітити вас. Менше = швидше.
 zh=守卫发现你所需的时间。越低 = 越快。
-ar=الوقت الذي يحتاجه الحراس لاكتشافك. أقل = أسرع.
 
 en=HEARING RANGE
 fr=PORTÉE D'OUÏE
@@ -195,7 +182,6 @@ da=HØRERÆKKEVIDDE
 ru=ДАЛЬНОСТЬ СЛУХА
 uk=ДАЛЬНІСТЬ СЛУХУ
 zh=听觉范围
-ar=مدى السمع
 
 en=How far guards hear you. 100 = normal.
 fr=Distance à laquelle les gardes vous entendent. 100 = normal.
@@ -209,7 +195,6 @@ da=Hvor langt vagter kan høre dig. 100 = normal.
 ru=Как далеко охрана вас слышит. 100 = обычно.
 uk=Як далеко охоронці вас чують. 100 = типово.
 zh=守卫能听到你的距离。100 = 正常。
-ar=المسافة التي يسمعك منها الحراس. 100 = عادي.
 
 en=KEEP TRACKING YOU FOR
 fr=VOUS SUIVENT ENCORE PENDANT
@@ -223,7 +208,6 @@ da=FØLGER DIG STADIG I
 ru=СЛЕДЯТ ЗА ВАМИ ЕЩЕ
 uk=СТЕЖАТЬ ЗА ВАМИ ЩЕ
 zh=持续追踪时长
-ar=مدة تعقبك
 
 en=How long guards still know where you are after losing sight.
 fr=Combien de temps les gardes savent encore où vous êtes après vous avoir perdu de vue.
@@ -237,7 +221,6 @@ da=Hvor længe vagter stadig ved, hvor du er, efter de har mistet dig af syne.
 ru=Сколько охрана еще знает, где вы, после того как потеряла вас из виду.
 uk=Скільки охоронці ще знають, де ви, після того як втратили вас з очей.
 zh=失去视线后，守卫仍知道你位置的时长。
-ar=المدة التي يبقى فيها الحراس يعرفون مكانك بعد أن يفقدوا رؤيتك.
 
 en=GUESS WHERE YOU WENT
 fr=DEVINER OÙ VOUS ALLEZ
@@ -251,7 +234,6 @@ da=GÆT HVOR DU GIK HEN
 ru=УГАДЫВАНИЕ ПУТИ
 uk=ПЕРЕДБАЧЕННЯ МАРШРУТУ
 zh=预判你的去向
-ar=تخمين وجهتك
 
 en=How far ahead guards guess your path.
 fr=Jusqu'où les gardes anticipent votre trajet.
@@ -265,7 +247,6 @@ da=Hvor langt frem vagter gætter din vej.
 ru=Как далеко вперед охрана предугадывает ваш путь.
 uk=Як далеко вперед охоронці вгадують ваш шлях.
 zh=守卫预判你路线的距离。
-ar=إلى أي مدى يخمن الحراس مسارك مسبقا.
 
 en=SEARCH AREA
 fr=ZONE DE RECHERCHE
@@ -279,7 +260,6 @@ da=SØGEOMRÅDE
 ru=ЗОНА ПОИСКА
 uk=ЗОНА ПОШУКУ
 zh=搜索范围
-ar=منطقة البحث
 
 en=How wide guards search for you.
 fr=Étendue de la zone où les gardes vous cherchent.
@@ -293,7 +273,6 @@ da=Hvor bredt vagter leder efter dig.
 ru=Насколько широко охрана вас ищет.
 uk=Наскільки широко охоронці вас шукають.
 zh=守卫搜索你的范围。
-ar=مدى اتساع بحث الحراس عنك.
 
 en=SEARCH TIME
 fr=DURÉE DE RECHERCHE
@@ -307,7 +286,6 @@ da=SØGETID
 ru=ВРЕМЯ ПОИСКА
 uk=ЧАС ПОШУКУ
 zh=搜索时长
-ar=وقت البحث
 
 en=How long guards keep searching.
 fr=Durée pendant laquelle les gardes continuent de chercher.
@@ -321,7 +299,6 @@ da=Hvor længe vagter bliver ved med at lede.
 ru=Как долго охрана продолжает поиск.
 uk=Скільки часу охоронці продовжують пошук.
 zh=守卫持续搜索的时间。
-ar=المدة التي يواصل فيها الحراس البحث.
 
 en=REACTION TIME
 fr=TEMPS DE RÉACTION
@@ -335,7 +312,6 @@ da=REAKTIONSTID
 ru=ВРЕМЯ РЕАКЦИИ
 uk=ЧАС РЕАКЦІЇ
 zh=反应时间
-ar=وقت رد الفعل
 
 en=How quickly guards react. Lower = faster.
 fr=Vitesse de réaction des gardes. Plus bas = plus rapide.
@@ -349,7 +325,6 @@ da=Hvor hurtigt vagter reagerer. Lavere = hurtigere.
 ru=Как быстро реагирует охрана. Ниже = быстрее.
 uk=Як швидко реагують охоронці. Менше = швидше.
 zh=守卫的反应速度。越低 = 越快。
-ar=سرعة رد فعل الحراس. أقل = أسرع.
 
 en=GROUP SEARCH DELAY
 fr=DÉLAI DE RECHERCHE GROUPÉE
@@ -363,7 +338,6 @@ da=FORSINKET GRUPPESØGNING
 ru=ЗАДЕРЖКА ГРУППОВОГО ПОИСКА
 uk=ЗАТРИМКА ГРУПОВОГО ПОШУКУ
 zh=集体搜索延迟
-ar=تأخير البحث الجماعي
 
 en=How quickly guards join a search.
 fr=Rapidité avec laquelle les gardes rejoignent une recherche.
@@ -377,7 +351,6 @@ da=Hvor hurtigt vagter slutter sig til en søgning.
 ru=Как быстро охранники присоединяются к поиску.
 uk=Як швидко охоронці долучаються до пошуку.
 zh=守卫加入搜索的速度。
-ar=سرعة انضمام الحراس إلى البحث.
 
 en=CHANCE TO CHECK BEHIND
 fr=PROBABILITÉ DE REGARDER DERRIÈRE
@@ -391,7 +364,6 @@ da=CHANCE FOR AT TJEKKE BAGUD
 ru=ШАНС ОГЛЯНУТЬСЯ
 uk=ШАНС ОЗИРНУТИСЯ
 zh=查看身后几率
-ar=احتمال النظر للخلف
 
 en=Chance a guard looks behind him. 0 to 1.
 fr=Probabilité qu'un garde regarde derrière lui. 0 à 1.
@@ -405,7 +377,6 @@ da=Chancen for, at en vagt kigger bag sig. 0 til 1.
 ru=Вероятность, что охранник оглянется. От 0 до 1.
 uk=Шанс, що охоронець озирнеться. Від 0 до 1.
 zh=守卫回头查看的几率。0 到 1。
-ar=احتمال أن ينظر الحارس خلفه. من 0 إلى 1.
 
 en=ALERT SPREAD DELAY
 fr=DÉLAI DE PROPAGATION D'ALERTE
@@ -419,7 +390,6 @@ da=FORSINKET ALARMSPREDNING
 ru=ЗАДЕРЖКА ПЕРЕДАЧИ ТРЕВОГИ
 uk=ЗАТРИМКА ПЕРЕДАЧІ ТРИВОГИ
 zh=警报传递延迟
-ar=تأخير انتشار الإنذار
 
 en=How fast guards tell each other where you are.
 fr=Vitesse à laquelle les gardes se signalent votre position.
@@ -433,7 +403,6 @@ da=Hvor hurtigt vagter fortæller hinanden, hvor du er.
 ru=Как быстро охранники сообщают друг другу, где вы.
 uk=Як швидко охоронці повідомляють одне одному, де ви.
 zh=守卫互相通报你位置的速度。
-ar=سرعة إخبار الحراس بعضهم بعضا بمكانك.
 
 en=ALERT SPREAD RANGE
 fr=PORTÉE DE PROPAGATION D'ALERTE
@@ -447,7 +416,6 @@ da=RÆKKEVIDDE FOR ALARM
 ru=ДАЛЬНОСТЬ ПЕРЕДАЧИ ТРЕВОГИ
 uk=ДАЛЬНІСТЬ ПЕРЕДАЧІ ТРИВОГИ
 zh=警报传递范围
-ar=مدى انتشار الإنذار
 
 en=How far that warning reaches.
 fr=Portée de cet avertissement.
@@ -461,7 +429,6 @@ da=Hvor langt den advarsel når.
 ru=Как далеко расходится это предупреждение.
 uk=Як далеко сягає це попередження.
 zh=该警报能传多远。
-ar=المسافة التي يصلها ذلك التحذير.
 
 en=SUPPRESSION RECOVERY
 fr=RÉCUPÉRATION SOUS LE FEU
@@ -475,7 +442,6 @@ da=GENOPRETNING UNDER ILD
 ru=ВОССТАНОВЛЕНИЕ ПОД ОГНЕМ
 uk=ВІДНОВЛЕННЯ ПІД ВОГНЕМ
 zh=压制恢复
-ar=التعافي من الإخماد
 
 en=How fast guards pop back up under fire.
 fr=Vitesse à laquelle les gardes ressortent de leur couvert sous le feu.
@@ -489,7 +455,6 @@ da=Hvor hurtigt vagter dukker op igen under beskydning.
 ru=Как быстро охранники снова высовываются под огнем.
 uk=Як швидко охоронці знову висовуються під вогнем.
 zh=守卫在火力下重新探身的速度。
-ar=سرعة عودة الحراس للظهور تحت النيران.
 
 en=SURPRISE FREEZE
 fr=TEMPS DE SURPRISE
@@ -503,7 +468,6 @@ da=OVERRASKELSESPAUSE
 ru=ОЦЕПЕНЕНИЕ
 uk=ЗАЦІПЕНІННЯ
 zh=受惊僵直
-ar=تجمد المفاجأة
 
 en=How long guards freeze when surprised.
 fr=Durée pendant laquelle les gardes se figent quand ils sont surpris.
@@ -517,7 +481,6 @@ da=Hvor længe vagter stivner, når de bliver overrasket.
 ru=Как долго охранники цепенеют от неожиданности.
 uk=Скільки охоронці стоять заціпенілі від несподіванки.
 zh=守卫受惊时僵住的时长。
-ar=مدة تجمد الحراس عند مفاجأتهم.
 
 en=GRENADE ACCURACY
 fr=PRÉCISION DES GRENADES
@@ -531,7 +494,6 @@ da=GRANATPRÆCISION
 ru=ТОЧНОСТЬ ГРАНАТ
 uk=ТОЧНІСТЬ ГРАНАТ
 zh=手雷精度
-ar=دقة القنابل
 
 en=RETAIL
 fr=D'ORIGINE
@@ -545,7 +507,6 @@ da=ORIGINAL
 ru=КАК В ИГРЕ
 uk=ЯК У ГРІ
 zh=原版
-ar=الأصلي
 
 en=ONE STEP BETTER
 fr=UN CRAN AU-DESSUS
@@ -559,7 +520,6 @@ da=ET TRIN BEDRE
 ru=НА УРОВЕНЬ ВЫШЕ
 uk=НА РІВЕНЬ ВИЩЕ
 zh=提升一级
-ar=أفضل بدرجة
 
 en=ALL HIGH
 fr=TOUT AU MAX
@@ -573,7 +533,6 @@ da=ALT PÅ HØJ
 ru=МАКСИМУМ
 uk=МАКСИМУМ
 zh=全部最高
-ar=الكل عال
 
 en=How well enemies throw grenades.
 fr=Précision des lancers de grenades ennemis.
@@ -587,7 +546,6 @@ da=Hvor godt fjender kaster granater.
 ru=Насколько метко враги бросают гранаты.
 uk=Наскільки влучно вороги кидають гранати.
 zh=敌人投掷手雷的准确度。
-ar=مدى إتقان الأعداء لرمي القنابل.
 
 en=FLANKING
 fr=DÉBORDEMENT
@@ -601,7 +559,6 @@ da=FLANKERING
 ru=ОБХОД С ФЛАНГА
 uk=ОБХІД З ФЛАНГУ
 zh=包抄
-ar=الالتفاف
 
 en=Guards try to get around your side.
 fr=Les gardes tentent de vous prendre par le flanc.
@@ -615,7 +572,6 @@ da=Vagter prøver at komme rundt om din flanke.
 ru=Охрана пытается зайти вам во фланг.
 uk=Охоронці намагаються обійти вас збоку.
 zh=守卫试图绕到你的侧面。
-ar=يحاول الحراس الالتفاف على جانبك.
 
 en=EXTRA CHARGERS
 fr=ASSAILLANTS EN PLUS
@@ -629,7 +585,6 @@ da=EKSTRA STORMERE
 ru=БОЛЬШЕ ШТУРМОВИКОВ
 uk=БІЛЬШЕ ШТУРМОВИКІВ
 zh=更多冲锋守卫
-ar=مهاجمون إضافيون
 
 en=More guards rush your position.
 fr=Plus de gardes chargent votre position.
@@ -643,7 +598,6 @@ da=Flere vagter stormer din position.
 ru=Больше охранников бросается на вашу позицию.
 uk=Більше охоронців кидаються на вашу позицію.
 zh=更多守卫冲向你的位置。
-ar=حراس أكثر يندفعون نحو موقعك.
 
 en=FLANK DELAY
 fr=DÉLAI DE DÉBORDEMENT
@@ -657,7 +611,6 @@ da=VENT FØR FLANKERING
 ru=ЗАДЕРЖКА ОБХОДА
 uk=ЗАТРИМКА ОБХОДУ
 zh=包抄延迟
-ar=تأخير الالتفاف
 
 en=How long before guards try to flank.
 fr=Temps avant que les gardes tentent un débordement.
@@ -671,7 +624,6 @@ da=Hvor længe før vagter forsøger at flankere.
 ru=Через сколько охрана пытается обойти с фланга.
 uk=Скільки часу до спроби обходу з флангу.
 zh=守卫尝试包抄前的等待时间。
-ar=المدة قبل أن يحاول الحراس الالتفاف.
 
 en=CHARGE DELAY
 fr=DÉLAI DE CHARGE
@@ -685,7 +637,6 @@ da=VENT FØR STORMANGREB
 ru=ЗАДЕРЖКА ШТУРМА
 uk=ЗАТРИМКА ШТУРМУ
 zh=冲锋延迟
-ar=تأخير الاندفاع
 
 en=How long before guards rush you.
 fr=Temps avant que les gardes vous chargent.
@@ -699,7 +650,6 @@ da=Hvor længe før vagter stormer mod dig.
 ru=Через сколько охрана бросается на вас.
 uk=Скільки часу до того, як охоронці кинуться на вас.
 zh=守卫冲向你之前的等待时间。
-ar=المدة قبل أن يندفع الحراس نحوك.
 
 en=TIME BETWEEN GRENADES
 fr=TEMPS ENTRE GRENADES
@@ -713,7 +663,6 @@ da=TID MELLEM GRANATER
 ru=ИНТЕРВАЛ ГРАНАТ
 uk=ЧАС МІЖ ГРАНАТАМИ
 zh=手雷间隔
-ar=الوقت بين القنابل
 
 en=Lower = grenades more often.
 fr=Plus bas = grenades plus fréquentes.
@@ -727,7 +676,6 @@ da=Lavere = granater oftere.
 ru=Ниже = гранаты чаще.
 uk=Менше = гранати частіше.
 zh=越低 = 投弹越频繁。
-ar=أقل = قنابل أكثر تكرارا.
 
 en=HUNT TIME
 fr=DURÉE DE TRAQUE
@@ -741,7 +689,6 @@ da=JAGTTID
 ru=ВРЕМЯ ОХОТЫ
 uk=ЧАС ПОЛЮВАННЯ
 zh=追捕时长
-ar=وقت المطاردة
 
 en=How long guards hunt you before giving up.
 fr=Combien de temps les gardes vous traquent avant d'abandonner.
@@ -755,7 +702,6 @@ da=Hvor længe vagter jager dig, før de giver op.
 ru=Как долго охрана охотится на вас, прежде чем сдаться.
 uk=Скільки охоронці полюють на вас, перш ніж здатися.
 zh=守卫放弃前追捕你的时长。
-ar=مدة مطاردة الحراس لك قبل الاستسلام.
 
 en=MISSES BEFORE MOVING
 fr=TIRS RATÉS AVANT DÉPLACEMENT
@@ -769,7 +715,6 @@ da=FORBISKUD FØR FLYTNING
 ru=ПРОМАХОВ ДО СМЕНЫ ПОЗИЦИИ
 uk=ПРОМАХІВ ДО ЗМІНИ ПОЗИЦІЇ
 zh=转移前未命中数
-ar=طلقات طائشة قبل التحرك
 
 en=Missed shots before a guard changes position.
 fr=Tirs manqués avant qu'un garde change de position.
@@ -783,7 +728,6 @@ da=Forbiskud, før en vagt skifter position.
 ru=Сколько промахов, прежде чем охранник сменит позицию.
 uk=Промахи, після яких охоронець змінює позицію.
 zh=守卫转移位置前的未命中次数。
-ar=الطلقات الطائشة قبل أن يغير الحارس موقعه.
 
 en=LONGER COVER FIRE
 fr=TIR DE COUVERTURE PROLONGÉ
@@ -797,7 +741,6 @@ da=LÆNGERE DÆKILD
 ru=ДОЛЬШЕ ПОДАВЛЯЮЩИЙ ОГОНЬ
 uk=ДОВШИЙ ВОГОНЬ ПРИКРИТТЯ
 zh=延长掩护射击
-ar=نيران تغطية أطول
 
 en=Guards shoot longer to pin you down.
 fr=Les gardes tirent plus longtemps pour vous clouer sur place.
@@ -811,7 +754,6 @@ da=Vagter skyder længere for at holde dig nede.
 ru=Охрана дольше стреляет, чтобы прижать вас.
 uk=Охоронці стріляють довше, щоб притиснути вас.
 zh=守卫射击更久以压制你。
-ar=يطلق الحراس النار مدة أطول لتثبيتك.
 
 en=TIME BEFORE SHOTS HIT
 fr=DÉLAI AVANT DE TOUCHER
@@ -825,7 +767,6 @@ da=TID FØR SKUD RAMMER
 ru=ВРЕМЯ ДО ПОПАДАНИЙ
 uk=ЧАС ДО ВЛУЧАНЬ
 zh=命中延迟
-ar=الوقت قبل إصابة الطلقات
 
 en=How long after spotting you guards start hitting you. Lower = sooner.
 fr=Temps après vous avoir repéré avant que les gardes vous touchent. Plus bas = plus tôt.
@@ -839,7 +780,6 @@ da=Hvor længe der går, fra vagter opdager dig, til de begynder at ramme dig. L
 ru=Через сколько после обнаружения охрана начинает попадать в вас. Ниже = раньше.
 uk=Через скільки часу після виявлення охоронці починають влучати. Менше = раніше.
 zh=守卫发现你后多久开始命中你。越低 = 越早。
-ar=المدة بعد اكتشافك قبل أن تبدأ طلقات الحراس بإصابتك. أقل = أبكر.
 
 en=FASTEST FIRST SHOT
 fr=PREMIER TIR LE PLUS RAPIDE
@@ -853,7 +793,6 @@ da=HURTIGSTE FØRSTE SKUD
 ru=МИН. ВРЕМЯ ДО ВЫСТРЕЛА
 uk=НАЙШВИДШИЙ ПЕРШИЙ ПОСТРІЛ
 zh=最快首发
-ar=أسرع طلقة أولى
 
 en=No guard opens fire sooner than this after spotting you.
 fr=Aucun garde n'ouvre le feu plus tôt que ce délai après vous avoir repéré.
@@ -867,7 +806,6 @@ da=Ingen vagt åbner ild tidligere end dette efter at have opdaget dig.
 ru=Ни один охранник не открывает огонь раньше этого после обнаружения.
 uk=Жоден охоронець не відкриє вогонь раніше за цей час після виявлення.
 zh=守卫发现你后，开火不会早于此时间。
-ar=لا يطلق أي حارس النار قبل هذه المدة بعد اكتشافك.
 
 en=COVER PROTECTION
 fr=PROTECTION DES COUVERTS
@@ -881,7 +819,6 @@ da=BESKYTTELSE I DÆKNING
 ru=ЗАЩИТА УКРЫТИЯ
 uk=ЗАХИСТ УКРИТТЯ
 zh=掩体保护
-ar=حماية الغطاء
 
 en=How much harder you are to hit behind cover. 1 = normal game.
 fr=À quel point vous êtes plus dur à toucher derrière un couvert. 1 = jeu normal.
@@ -895,7 +832,6 @@ da=Hvor meget sværere du er at ramme bag dækning. 1 = normalt spil.
 ru=Насколько труднее попасть в вас за укрытием. 1 = как в игре.
 uk=Наскільки важче влучити у вас за укриттям. 1 = як у грі.
 zh=在掩体后你被命中的难度增加多少。1 = 原版。
-ar=مدى صعوبة إصابتك خلف الغطاء. 1 = اللعبة الأصلية.
 
 en=SHADOW PROTECTION
 fr=PROTECTION DE L'OMBRE
@@ -909,7 +845,6 @@ da=BESKYTTELSE I SKYGGE
 ru=ЗАЩИТА ТЕНИ
 uk=ЗАХИСТ ТІНІ
 zh=阴影保护
-ar=حماية الظل
 
 en=How much harder you are to hit in shadow. 1 = normal game.
 fr=À quel point vous êtes plus dur à toucher dans l'ombre. 1 = jeu normal.
@@ -923,7 +858,6 @@ da=Hvor meget sværere du er at ramme i skygge. 1 = normalt spil.
 ru=Насколько труднее попасть в вас в тени. 1 = как в игре.
 uk=Наскільки важче влучити у вас у тіні. 1 = як у грі.
 zh=在阴影中你被命中的难度增加多少。1 = 原版。
-ar=مدى صعوبة إصابتك في الظل. 1 = اللعبة الأصلية.
 
 en=GUARD RADIO CALLS
 fr=APPELS RADIO DES GARDES
@@ -937,7 +871,6 @@ da=VAGTERNES RADIOKALD
 ru=ВЫЗОВЫ ПО РАЦИИ
 uk=ВИКЛИКИ ПО РАЦІЇ
 zh=守卫无线电呼叫
-ar=نداءات لاسلكي الحراس
 
 en=Guards radio each other for help.
 fr=Les gardes s'appellent à l'aide par radio.
@@ -951,7 +884,6 @@ da=Vagter kalder hinanden over radio efter hjælp.
 ru=Охранники вызывают помощь по рации.
 uk=Охоронці кличуть одне одного на допомогу по рації.
 zh=守卫通过无线电互相求援。
-ar=يطلب الحراس المساعدة من بعضهم عبر اللاسلكي.
 
 en=TIME BEFORE RADIOING
 fr=DÉLAI AVANT APPEL RADIO
@@ -965,7 +897,6 @@ da=TID FØR RADIOKALD
 ru=ВРЕМЯ ДО ВЫЗОВА
 uk=ЧАС ДО ВИКЛИКУ
 zh=呼叫延迟
-ar=الوقت قبل النداء
 
 en=How long before a guard calls. Kill him first and no call.
 fr=Temps avant qu'un garde appelle. Tuez-le avant et il n'y a pas d'appel.
@@ -979,7 +910,6 @@ da=Hvor længe før en vagt kalder. Dræb ham først, så kommer der intet kald.
 ru=Через сколько охранник выходит на связь. Убейте его раньше, и вызова не будет.
 uk=Скільки часу до виклику. Убийте охоронця раніше — виклику не буде.
 zh=守卫呼叫前的时间。抢先击杀则不会呼叫。
-ar=المدة قبل أن ينادي الحارس. اقتله أولا فلا نداء.
 
 en=CONTACT RADIUS
 fr=RAYON DE CONTACT
@@ -993,7 +923,6 @@ da=KONTAKTRADIUS
 ru=РАДИУС КОНТАКТА
 uk=РАДІУС КОНТАКТУ
 zh=接敌呼叫半径
-ar=نطاق الاتصال
 
 en=How far a 'found him' call reaches.
 fr=Portée d'un appel signalant que vous êtes trouvé.
@@ -1007,7 +936,6 @@ da=Hvor langt et 'fundet ham'-kald når.
 ru=Как далеко слышен вызов «нашел его».
 uk=Як далеко сягає виклик «знайшов його».
 zh=“发现目标”呼叫的传播距离。
-ar=المسافة التي يصلها نداء «وجدته».
 
 en=GUARDS SENT ON CONTACT
 fr=GARDES ENVOYÉS AU CONTACT
@@ -1021,7 +949,6 @@ da=VAGTER SENDT VED KONTAKT
 ru=ОХРАННИКОВ НА КОНТАКТ
 uk=ОХОРОНЦІВ НА КОНТАКТ
 zh=接敌派出守卫数
-ar=الحراس المرسلون عند الاتصال
 
 en=Guards that come to a 'found him' call.
 fr=Gardes qui répondent à un appel signalant que vous êtes trouvé.
@@ -1035,7 +962,6 @@ da=Vagter, der kommer ved et 'fundet ham'-kald.
 ru=Сколько охранников приходит на вызов «нашел его».
 uk=Скільки охоронців приходить на виклик «знайшов його».
 zh=响应“发现目标”呼叫而来的守卫数。
-ar=الحراس الذين يلبون نداء «وجدته».
 
 en=CONTACT COOLDOWN
 fr=ATTENTE ENTRE CONTACTS
@@ -1049,7 +975,6 @@ da=KONTAKTVENTETID
 ru=ПАУЗА МЕЖДУ КОНТАКТАМИ
 uk=ПАУЗА МІЖ КОНТАКТАМИ
 zh=接敌呼叫冷却
-ar=فاصل الاتصال
 
 en=Wait before the same guard calls again.
 fr=Attente avant que le même garde rappelle.
@@ -1063,7 +988,6 @@ da=Ventetid, før den samme vagt kalder igen.
 ru=Пауза, прежде чем тот же охранник вызовет снова.
 uk=Очікування, перш ніж той самий охоронець викличе знову.
 zh=同一守卫再次呼叫前的等待时间。
-ar=الانتظار قبل أن ينادي الحارس نفسه مجددا.
 
 en=PINCER MOVES
 fr=PRISE EN TENAILLE
@@ -1077,7 +1001,6 @@ da=KNIBTANGSMANØVRER
 ru=КЛЕЩИ
 uk=КЛІЩІ
 zh=钳形攻势
-ar=حركات الكماشة
 
 en=Guards come at you from both sides.
 fr=Les gardes arrivent sur vous des deux côtés.
@@ -1091,7 +1014,6 @@ da=Vagter angriber dig fra begge sider.
 ru=Охрана заходит к вам с двух сторон.
 uk=Охоронці заходять на вас з обох боків.
 zh=守卫从两侧包夹你。
-ar=يهاجمك الحراس من الجانبين.
 
 en=PINCER WIDTH
 fr=LARGEUR DE TENAILLE
@@ -1105,7 +1027,6 @@ da=KNIBTANGSBREDDE
 ru=ШИРИНА КЛЕЩЕЙ
 uk=ШИРИНА КЛІЩІВ
 zh=钳形宽度
-ar=عرض الكماشة
 
 en=How wide guards spread out to your sides.
 fr=Écartement des gardes sur vos flancs.
@@ -1119,7 +1040,6 @@ da=Hvor bredt vagter spreder sig ud til dine sider.
 ru=Насколько широко охрана расходится по сторонам от вас.
 uk=Наскільки широко охоронці розходяться по боках від вас.
 zh=守卫向你两侧展开的宽度。
-ar=مدى انتشار الحراس على جانبيك.
 
 en=ALERT RADIUS
 fr=RAYON D'ALERTE
@@ -1133,7 +1053,6 @@ da=ALARMRADIUS
 ru=РАДИУС ТРЕВОГИ
 uk=РАДІУС ТРИВОГИ
 zh=警戒呼叫半径
-ar=نطاق الإنذار
 
 en=How far a searching guard's call reaches.
 fr=Portée de l'appel d'un garde qui vous cherche.
@@ -1147,7 +1066,6 @@ da=Hvor langt en søgende vagts kald når.
 ru=Как далеко слышен вызов ищущего охранника.
 uk=Як далеко сягає виклик охоронця, що шукає.
 zh=搜索中守卫的呼叫传播距离。
-ar=المسافة التي يصلها نداء الحارس الباحث.
 
 en=GUARDS SENT ON ALERT
 fr=GARDES ENVOYÉS EN ALERTE
@@ -1161,7 +1079,6 @@ da=VAGTER SENDT VED ALARM
 ru=ОХРАННИКОВ НА ТРЕВОГУ
 uk=ОХОРОНЦІВ НА ТРИВОГУ
 zh=警戒派出守卫数
-ar=الحراس المرسلون عند الإنذار
 
 en=Guards that join a search call.
 fr=Gardes qui répondent à un appel de recherche.
@@ -1175,7 +1092,6 @@ da=Vagter, der deltager i et søgekald.
 ru=Сколько охранников откликается на вызов к поиску.
 uk=Скільки охоронців відгукується на виклик до пошуку.
 zh=响应搜索呼叫的守卫数。
-ar=الحراس الذين ينضمون إلى نداء البحث.
 
 en=ALERT COOLDOWN
 fr=ATTENTE ENTRE ALERTES
@@ -1189,7 +1105,6 @@ da=ALARMVENTETID
 ru=ПАУЗА МЕЖДУ ТРЕВОГАМИ
 uk=ПАУЗА МІЖ ТРИВОГАМИ
 zh=警戒冷却
-ar=فاصل الإنذار
 
 en=Wait between search calls in one area.
 fr=Attente entre deux appels de recherche dans une même zone.
@@ -1203,7 +1118,6 @@ da=Ventetid mellem søgekald i ét område.
 ru=Пауза между вызовами к поиску в одной зоне.
 uk=Очікування між викликами пошуку в одній зоні.
 zh=同一区域内搜索呼叫之间的等待时间。
-ar=الانتظار بين نداءات البحث في المنطقة نفسها.
 
 en=MISSED CHECK-INS
 fr=CONTACTS RADIO MANQUÉS
@@ -1217,7 +1131,6 @@ da=UDEBLEVNE MELDINGER
 ru=ПРОПУЩЕННЫЕ ДОКЛАДЫ
 uk=ПРОПУЩЕНІ ДОПОВІДІ
 zh=失联查看
-ar=البلاغات الفائتة
 
 en=A guard killed unseen is missed, and someone checks on him.
 fr=Un garde tué sans témoin finit par manquer à l'appel, et quelqu'un vient voir.
@@ -1231,7 +1144,6 @@ da=En vagt, der dræbes uset, bliver savnet, og nogen tjekker op på ham.
 ru=Незаметно убитого охранника хватятся, и кто-то придет проверить.
 uk=Відсутність непомітно вбитого охоронця помітять, і хтось прийде перевірити.
 zh=被暗中击杀的守卫会失联，有人前去查看。
-ar=يلاحظ الآخرون غياب الحارس المقتول خفية، فيأتي أحدهم لتفقده.
 
 en=CHECK-IN AFTER
 fr=ABSENCE REMARQUÉE APRÈS
@@ -1245,7 +1157,6 @@ da=SAVNET EFTER
 ru=ДОКЛАД ЧЕРЕЗ
 uk=ДОПОВІДЬ ЧЕРЕЗ
 zh=失联判定时间
-ar=البلاغ بعد
 
 en=How long before a dead guard is missed.
 fr=Temps avant qu'on remarque l'absence d'un garde mort.
@@ -1259,7 +1170,6 @@ da=Hvor længe før en død vagt bliver savnet.
 ru=Через сколько хватятся убитого охранника.
 uk=Через скільки часу помітять відсутність убитого охоронця.
 zh=守卫阵亡多久后被视为失联。
-ar=المدة قبل ملاحظة غياب الحارس الميت.
 
 en=CHECK-IN RADIUS
 fr=RAYON DE VÉRIFICATION
@@ -1273,7 +1183,6 @@ da=MELDINGSRADIUS
 ru=РАДИУС ДОКЛАДА
 uk=РАДІУС ДОПОВІДІ
 zh=查看半径
-ar=نطاق التفقد
 
 en=How close a guard must be to go check.
 fr=Distance maximale pour qu'un garde aille vérifier.
@@ -1287,7 +1196,6 @@ da=Hvor tæt en vagt skal være for at tjekke efter.
 ru=Как близко должен быть охранник, чтобы пойти проверить.
 uk=Як близько має бути охоронець, щоб піти перевірити.
 zh=守卫需在多近才会前去查看。
-ar=مدى القرب اللازم ليذهب الحارس للتفقد.
 
 en=MAN DOWN BACKUP
 fr=RENFORTS HOMME À TERRE
@@ -1301,7 +1209,6 @@ da=HJÆLP VED MAND NEDE
 ru=ПОДМОГА ПРИ ПОТЕРЕ
 uk=ПІДМОГА ДО ЗАГИБЛОГО
 zh=有人倒下增援
-ar=دعم عند سقوط زميل
 
 en=Nearby guards come when one is killed in sight of others.
 fr=Les gardes proches accourent quand l'un d'eux est tué sous les yeux des autres.
@@ -1315,7 +1222,6 @@ da=Vagter i nærheden kommer, når en bliver dræbt for øjnene af andre.
 ru=Ближние охранники приходят, когда одного убивают на глазах у других.
 uk=Охоронці поблизу приходять, коли когось убивають на очах в інших.
 zh=有守卫在他人视线中被杀时，附近守卫会赶来。
-ar=يأتي الحراس القريبون عندما يقتل أحدهم أمام الآخرين.
 
 en=BACKUP RADIUS
 fr=RAYON DES RENFORTS
@@ -1329,7 +1235,6 @@ da=FORSTÆRKNINGSRADIUS
 ru=РАДИУС ПОДМОГИ
 uk=РАДІУС ПІДМОГИ
 zh=增援半径
-ar=نطاق الدعم
 
 en=How far a man-down call reaches.
 fr=Portée d'un appel homme à terre.
@@ -1343,7 +1248,6 @@ da=Hvor langt et 'mand nede'-kald når.
 ru=Как далеко слышен вызов о потере.
 uk=Як далеко сягає виклик про загиблого.
 zh=“有人倒下”呼叫的传播距离。
-ar=المسافة التي يصلها نداء سقوط زميل.
 
 en=BACKUP GUARDS
 fr=GARDES EN RENFORT
@@ -1357,7 +1261,6 @@ da=FORSTÆRKNINGSVAGTER
 ru=ОХРАННИКОВ НА ПОДМОГУ
 uk=ОХОРОНЦІВ НА ПІДМОГУ
 zh=增援守卫数
-ar=حراس الدعم
 
 en=Guards that come to a man-down call.
 fr=Gardes qui répondent à un appel homme à terre.
@@ -1371,7 +1274,6 @@ da=Vagter, der kommer ved et 'mand nede'-kald.
 ru=Сколько охранников приходит на вызов о потере.
 uk=Скільки охоронців приходить на виклик про загиблого.
 zh=响应“有人倒下”呼叫的守卫数。
-ar=الحراس الذين يلبون نداء سقوط زميل.
 
 en=BACKUP COOLDOWN
 fr=ATTENTE ENTRE RENFORTS
@@ -1385,7 +1287,6 @@ da=FORSTÆRKNINGSVENTETID
 ru=ПАУЗА ПОДМОГИ
 uk=ПАУЗА ПІДМОГИ
 zh=增援冷却
-ar=فاصل الدعم
 
 en=Wait between man-down calls.
 fr=Attente entre deux appels homme à terre.
@@ -1399,4 +1300,3 @@ da=Ventetid mellem 'mand nede'-kald.
 ru=Пауза между вызовами о потере.
 uk=Очікування між викликами про загиблого.
 zh=“有人倒下”呼叫之间的等待时间。
-ar=الانتظار بين نداءات سقوط زميل.
