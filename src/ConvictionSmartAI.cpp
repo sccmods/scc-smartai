@@ -1,4 +1,6 @@
-// ConvictionSmartAI - Ultimate ASI Loader plugin for Splinter Cell: Conviction (PC, Conviction_game.exe 1.04).
+// ConvictionSmartAI - Ultimate ASI Loader plugin for Splinter Cell: Conviction (PC, Conviction_game.exe retail 1.04
+// and the Ubisoft Connect 2015 build, whose packed AI INIs hold the same tuned values; other builds: nothing is
+// installed). Addresses in comments are retail 1.04 ones.
 // Smarter guards, configured in ConvictionSmartAI.ini. Two parts:
 //
 // 1. Tuning (applied as the game reads its INIs; no UMD repacking).
@@ -647,11 +649,12 @@ bool ApplyRule(Rule r, char* v, size_t cap) {
 // =============================================================================================
 // Config cache access (FConfigFile::Read hook)
 // =============================================================================================
-constexpr DWORD FN_ConfigFileRead = 0x0043E7B0;  // void __thiscall(FConfigFile*, const char* name, FFileManager*)
-constexpr DWORD FN_MapFind = 0x0043DD0E;         // FConfigFile* __thiscall(TMap<FString,FConfigFile>*, FString*)
-constexpr DWORD VA_GConfig = 0x013A0FE0;
-constexpr DWORD VA_GConfig2 = 0x013A0FE4;
-constexpr DWORD VT_ConfigCacheIni = 0x00F40534;  // TConfigCacheIni<char>
+// Exe addresses: scc::VA(retail 1.04, Ubisoft Connect); 0 on any other build (DllMain then installs nothing).
+const DWORD FN_ConfigFileRead = scc::VA(0x0043E7B0, 0x0043F072);  // void __thiscall(FConfigFile*, const char* name, FFileManager*)
+const DWORD FN_MapFind = scc::VA(0x0043DD0E, 0x0043E85B);         // FConfigFile* __thiscall(TMap<FString,FConfigFile>*, FString*)
+const DWORD VA_GConfig = scc::VA(0x013A0FE0, 0x013A20A0);
+const DWORD VA_GConfig2 = scc::VA(0x013A0FE4, 0x013A20A4);
+const DWORD VT_ConfigCacheIni = scc::VA(0x00F40534, 0x00F40574);  // TConfigCacheIni<char>
 constexpr DWORD CFG_Files = 0x4;
 constexpr DWORD FILE_Dirty = 0x18;
 constexpr DWORD PAIR_Size = 0x34;
@@ -836,12 +839,19 @@ void __fastcall Hook_Read(void* file, void* edx, const char* name, void* fm) {
 bool CheckConfigCode() {
     const DWORD* vt = reinterpret_cast<const DWORD*>(VT_ConfigCacheIni);
     __try {
-        if (vt[VF_GetSectionPrivate / 4] != 0x0043EFCC || vt[VF_SetString / 4] != 0x0043F0B1 ||
-            vt[VF_SetArray / 4] != 0x0043F3E7)
+        if (vt[VF_GetSectionPrivate / 4] != scc::VA(0x0043EFCC, 0x0043F86F) ||
+            vt[VF_SetString / 4] != scc::VA(0x0043F0B1, 0x0043F954) ||
+            vt[VF_SetArray / 4] != scc::VA(0x0043F3E7, 0x0043FC8A))
             return false;
     } __except (EXCEPTION_EXECUTE_HANDLER) {
         return false;
     }
+    if (scc::GameBuild() == scc::BUILD_UBI2015)
+        return CheckBytes(FN_MapFind, "53 56 8B D9 8B 73") &&
+               CheckBytes(0x0043F48F, "8D 7E 04 50 8B CF E8 C1 F3 FF FF") &&  // Find: map at cache+4, MapFind
+               CheckBytes(0x0043F537, "E8 36 FB FF FF") &&                     // Find calls Read
+               CheckBytes(0x0043F2FD, "C2 08 00") &&                           // Read: ret 8
+               CheckBytes(0x00445E0C, "A3 A0 20 3A 01");                       // GConfig store
     return CheckBytes(FN_MapFind, "53 56 8B D9 8B 73") &&
            CheckBytes(0x0043EBEC, "8D 7E 04 50 8B CF E8 17 F1 FF FF") &&  // Find: map at cache+4, MapFind
            CheckBytes(0x0043EC94, "E8 17 FB FF FF") &&                     // Find calls Read
@@ -869,13 +879,13 @@ bool InstallReadHook() {
 // =============================================================================================
 // Squad radio
 // =============================================================================================
-constexpr DWORD VT_AIManager = 0x01000B14;       // AEAIManager ([LevelInfo+0x11B8], "EchelonLevelInfo" in older notes)
+const DWORD VT_AIManager = scc::VA(0x01000B14, 0x01000B4C);       // AEAIManager ([LevelInfo+0x11B8], "EchelonLevelInfo" in older notes)
 constexpr DWORD SLOT_Tick = 0xA4;
-constexpr DWORD FN_AIManagerTick = 0x00590886;   // UBOOL __thiscall(float DeltaTime, int TickType), ret 8
-constexpr DWORD VT_LevelInfo = 0x01000FB4;       // AEchelonLevelInfo
-constexpr DWORD VT_WarriorPerception = 0x0105094C;
-constexpr DWORD VT_UndercoverPerception = 0x01050B04;  // UEUndercoverPerception : UEWarriorPerception (same layout)
-constexpr DWORD FN_PostEvent = 0x005121E3;       // bool __thiscall(controller, event*, int, int)
+const DWORD FN_AIManagerTick = scc::VA(0x00590886, 0x00590DA0);   // UBOOL __thiscall(float DeltaTime, int TickType), ret 8
+const DWORD VT_LevelInfo = scc::VA(0x01000FB4, 0x01000FEC);       // AEchelonLevelInfo
+const DWORD VT_WarriorPerception = scc::VA(0x0105094C, 0x010509B4);
+const DWORD VT_UndercoverPerception = scc::VA(0x01050B04, 0x01050B6C);  // UEUndercoverPerception : UEWarriorPerception (same layout)
+const DWORD FN_PostEvent = scc::VA(0x005121E3, 0x00512976);       // bool __thiscall(controller, event*, int, int)
 
 constexpr DWORD AIM_Level = 0x130;
 constexpr DWORD LI_TimeSeconds = 0x688;
@@ -907,24 +917,25 @@ struct Sig {
     const char* what;
 };
 const Sig kSquadSigs[] = {
+    // Same bytes on both builds (no embedded addresses).
     {FN_AIManagerTick, "55 8B EC 83 EC 34 53 8B D9 E8", "AEAIManager::Tick"},
-    {0x00590F1E, "C2 08 00", "AEAIManager::Tick ret 8"},
-    {0x00590AAF, "8B 8B 30 01 00 00 F3 0F 10 81 88 06 00 00", "AIManager+0x130 LevelInfo, +0x688 TimeSeconds"},
+    {scc::VA(0x00590F1E, 0x00591438), "C2 08 00", "AEAIManager::Tick ret 8"},
+    {scc::VA(0x00590AAF, 0x00590FC9), "8B 8B 30 01 00 00 F3 0F 10 81 88 06 00 00", "AIManager+0x130 LevelInfo, +0x688 TimeSeconds"},
     {FN_PostEvent, "55 8B EC 8B 89 E8 05 00 00 83 EC 10", "AIController::PostEvent (+0x5E8)"},
-    {0x006385AB, "8B 8E 68 0C 00 00", "LevelInfo+0xC68 AI pawn count"},
-    {0x006385C1, "8B 8E 64 0C 00 00", "LevelInfo+0xC64 AI pawns"},
-    {0x006385CE, "8B 81 38 0A 00 00", "pawn+0xA38 controller"},
-    {0x006385D8, "8B 80 E8 05 00 00", "controller+0x5E8 perception"},
-    {0x006385E2, "F6 80 A8 00 00 00 01", "perception+0xA8 bit0 active"},
-    {0x005F452E, "8B 81 68 05 00 00 C3", "perception+0x568 mode"},
-    {0x006B6A00, "53 56 8B B1 EC 00 00 00 33 C0 85 F6 57 7E 1F 8B B9 E8 00 00 00 8D 97 F8 00 00 00 8B 1A 3B 5C 24 10 74 17 40 81 C2 0C 03 00 00",
+    {scc::VA(0x006385AB, 0x0063876E), "8B 8E 68 0C 00 00", "LevelInfo+0xC68 AI pawn count"},
+    {scc::VA(0x006385C1, 0x00638784), "8B 8E 64 0C 00 00", "LevelInfo+0xC64 AI pawns"},
+    {scc::VA(0x006385CE, 0x00638791), "8B 81 38 0A 00 00", "pawn+0xA38 controller"},
+    {scc::VA(0x006385D8, 0x0063879B), "8B 80 E8 05 00 00", "controller+0x5E8 perception"},
+    {scc::VA(0x006385E2, 0x006387A5), "F6 80 A8 00 00 00 01", "perception+0xA8 bit0 active"},
+    {scc::VA(0x005F452E, 0x005F46F1), "8B 81 68 05 00 00 C3", "perception+0x568 mode"},
+    {scc::VA(0x006B6A00, 0x006B6EA0), "53 56 8B B1 EC 00 00 00 33 C0 85 F6 57 7E 1F 8B B9 E8 00 00 00 8D 97 F8 00 00 00 8B 1A 3B 5C 24 10 74 17 40 81 C2 0C 03 00 00",
      "perception enemy infos +0xE8, 0x30C each, +0xF8 actor"},
-    {0x006B8FB7, "0F B6 80 59 01 00 00", "enemy info +0x159 stage"},
-    {0x006BAD31, "66 F7 46 04 00 01", "enemy info +0x4 & 0x100 visible"},
-    {0x005915DD, "8B 81 FC 07 00 00 05 C0 03 00 00 C3", "LevelInfo+0x7FC game, +0x3C0 players"},
-    {0x004C948D, "56 8B F1 57 8D 7E 08", "event location +0x08"},
-    {0x0060C78B, "C7 45 98 FC 00 00 00 8B B0 D0 05 00 00 81 C6 94 00 00 00", "event 0xFC sender, ctrl+0x5D0 pawn"},
-    {0x007E26AC, "8B 41 14 85 C0 74 09 F7 40 64 00 00 10 00", "event+0x14 player instigator"},
+    {scc::VA(0x006B8FB7, 0x006B9457), "0F B6 80 59 01 00 00", "enemy info +0x159 stage"},
+    {scc::VA(0x006BAD31, 0x006BB1D1), "66 F7 46 04 00 01", "enemy info +0x4 & 0x100 visible"},
+    {scc::VA(0x005915DD, 0x00591AF7), "8B 81 FC 07 00 00 05 C0 03 00 00 C3", "LevelInfo+0x7FC game, +0x3C0 players"},
+    {scc::VA(0x004C948D, 0x004C989E), "56 8B F1 57 8D 7E 08", "event location +0x08"},
+    {scc::VA(0x0060C78B, 0x0060C976), "C7 45 98 FC 00 00 00 8B B0 D0 05 00 00 81 C6 94 00 00 00", "event 0xFC sender, ctrl+0x5D0 pawn"},
+    {scc::VA(0x007E26AC, 0x007E2B72), "8B 41 14 85 C0 74 09 F7 40 64 00 00 10 00", "event+0x14 player instigator"},
 };
 
 template <class T>
@@ -1492,7 +1503,7 @@ void Scan(BYTE* aim) {
 bool g_squadFaulted = false;
 BYTE* g_faultLevel = nullptr;
 float g_faultTime = 0;
-constexpr DWORD G_NetSession = 0x0142DFC4;  // != 0: networked lockstep session
+const DWORD G_NetSession = scc::VA(0x0142DFC4, 0x0142F084);  // != 0: networked lockstep session
 
 bool Networked() {
     __try {
@@ -1570,6 +1581,20 @@ bool InstallSquad() {
     return WriteCode(VT_AIManager + SLOT_Tick, &v, 4);
 }
 
+// scc::InstallLevelGen() only knows the retail site. The same shared hook on the Ubisoft Connect exe:
+// LoadMap's call 0x7A1D92 -> 0x7955A6 (retail 0x7A186A -> 0x795364). Belongs in scc.h.
+bool InstallLevelGen() {
+    if (scc::GameBuild() != scc::BUILD_UBI2015) return scc::InstallLevelGen();
+    scc::LevelShared* s = scc::LevelBlock();
+    if (!s) return false;
+    if (s->hooked) return true;
+    scc::PatchLock lock;
+    if (s->hooked) return true;
+    int r = scc::ChainCall5(0x007A1D92, 0x007955A6, reinterpret_cast<void*>(&scc::LevelLoadStub), &scc::g_levelNext);
+    if (r > 0) s->hooked = 1;
+    return r > 0;
+}
+
 }  // namespace
 
 BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID) {
@@ -1587,7 +1612,7 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID) {
         g_log = OpenLog(g_dir, "ConvictionSmartAI");
     }
     const Config& c = g_cfg;
-    Log("ConvictionSmartAI loaded");
+    Log("ConvictionSmartAI loaded (game build: %s)", scc::BuildName(scc::GameBuild()));
     Log("[Senses] VisionRange=%g%% DetectionTime=%g%% HearingRange=%g%% SixthSense=%g s LKPPrediction=%g s",
         c.visionRange, c.detectionTime, c.hearingRange, c.sixthSense, c.lkpPrediction);
     Log("[Search] SearchRadius=%g%% SearchTime=%g%% ReactionDelay=%g%% GroupSearchDelay=%g%% CheckBehind=%g",
@@ -1605,7 +1630,11 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID) {
         Log("Not Conviction_game.exe at 0x400000; nothing installed");
         return TRUE;
     }
-    scc::InstallLevelGen();
+    if (scc::GameBuild() == scc::BUILD_UNKNOWN) {
+        Log("Conviction_game.exe is not a known build (retail 1.04 or Ubisoft Connect 2015); nothing installed");
+        return TRUE;
+    }
+    InstallLevelGen();
     if (!CheckConfigCode()) Log("Unexpected config code in Conviction_game.exe; tuning disabled");
     else Log(InstallReadHook() ? "Tuning: hook installed on FConfigFile::Read (%d targets)"
                                : "Tuning: hook install failed", (int)(sizeof(kTargets) / sizeof(kTargets[0])));
