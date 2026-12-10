@@ -846,12 +846,12 @@ bool CheckConfigCode() {
     } __except (EXCEPTION_EXECUTE_HANDLER) {
         return false;
     }
-    if (scc::GameBuild() == scc::BUILD_UBI2015)
+    if (scc::UbiLayout())
         return CheckBytes(FN_MapFind, "53 56 8B D9 8B 73") &&
-               CheckBytes(0x0043F48F, "8D 7E 04 50 8B CF E8 C1 F3 FF FF") &&  // Find: map at cache+4, MapFind
-               CheckBytes(0x0043F537, "E8 36 FB FF FF") &&                     // Find calls Read
-               CheckBytes(0x0043F2FD, "C2 08 00") &&                           // Read: ret 8
-               CheckBytes(0x00445E0C, "A3 A0 20 3A 01");                       // GConfig store
+               CheckBytes(scc::VA(0, 0x0043F48F), "8D 7E 04 50 8B CF E8 C1 F3 FF FF") &&  // Find: map at cache+4, MapFind
+               CheckBytes(scc::VA(0, 0x0043F537), "E8 36 FB FF FF") &&                     // Find calls Read
+               CheckBytes(scc::VA(0, 0x0043F2FD), "C2 08 00") &&                           // Read: ret 8
+               CheckBytes(scc::VA(0, 0x00445E0C), "A3 A0 20 3A 01");                       // GConfig store
     return CheckBytes(FN_MapFind, "53 56 8B D9 8B 73") &&
            CheckBytes(0x0043EBEC, "8D 7E 04 50 8B CF E8 17 F1 FF FF") &&  // Find: map at cache+4, MapFind
            CheckBytes(0x0043EC94, "E8 17 FB FF FF") &&                     // Find calls Read
@@ -1584,7 +1584,7 @@ bool InstallSquad() {
 // scc::InstallLevelGen() only knows the retail site. The same shared hook on the Ubisoft Connect exe:
 // LoadMap's call 0x7A1D92 -> 0x7955A6 (retail 0x7A186A -> 0x795364). Belongs in scc.h.
 bool InstallLevelGen() {
-    if (scc::GameBuild() != scc::BUILD_UBI2015) return scc::InstallLevelGen();
+    if (!scc::UbiLayout()) return scc::InstallLevelGen();
     scc::LevelShared* s = scc::LevelBlock();
     if (!s) return false;
     if (s->hooked) return true;
